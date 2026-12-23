@@ -1,40 +1,40 @@
 # Internships and fresher jobs in India, updated every day
 
-Open internships, fresher jobs and graduate roles in India, read from employers' own hiring pages. Updated 22 December 2026.
+Open internships, fresher jobs and graduate roles in India, read from employers' own hiring pages. Updated 23 December 2026.
 
 - [Internships in India](INTERNSHIPS.md): 300 roles
-- [Fresher and graduate jobs in India](FRESHER_JOBS.md): 171 roles
-- [Remote fresher jobs and internships](REMOTE.md): 174 roles
+- [Fresher and graduate jobs in India](FRESHER_JOBS.md): 207 roles
+- [Remote fresher jobs and internships](REMOTE.md): 186 roles
 
 ## Newest internships
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 23 Dec | [Internship -Optometry](https://dronacharya.ai/jobs/internship-optometry-narayana-nethralaya-zshtxwv225) | Narayana Nethralaya | Bangalore, Karnataka, India |  |
 | 22 Dec | [Founder's Office Intern, Talent](https://dronacharya.ai/jobs/founder-s-office-intern-talent-prodigal-s35wr03dmw) | Prodigal | Mumbai |  |
+| 22 Dec | [Intern, Talent Acquisition (US - SME)](https://dronacharya.ai/jobs/intern-talent-acquisition-us-sme-interview-kickstart-55672ec40t) | Interview Kickstart | India; Bengaluru |  |
+| 22 Dec | [Digital Marketing Analytics Intern](https://dronacharya.ai/jobs/digital-marketing-analytics-intern-teradata-x2s13x8kmt) | Teradata | New Delhi, Delhi, India |  |
 | 21 Dec | [Job Title: IT Business Development Executive - Intern](https://dronacharya.ai/jobs/job-title-it-business-development-executive-intern-weq-technologies-adf7en4mjd) | WEQ Technologies | Goregaon, Maharashtra, India |  |
 | 21 Dec | [Security Researcher - Intern](https://dronacharya.ai/jobs/security-researcher-intern-cloudsek-a93hxx22gb) | CloudSEK | Bengaluru, Karnataka, India |  |
 | 21 Dec | [Intern - Admin team](https://dronacharya.ai/jobs/intern-admin-team-paytm-17rqk7wyke) | Paytm | Noida, Uttar Pradesh |  |
 | 21 Dec | [Marketing Intern](https://dronacharya.ai/jobs/marketing-intern-weekday-ai-2pb623t8bx) | Weekday AI | Mumbai, Maharashtra, India |  |
 | 21 Dec | [Human Resource Business Patner-Intern](https://dronacharya.ai/jobs/human-resource-business-patner-intern-lokal-app-4efg4egng8) | Lokal App | Bengaluru, Karnataka, India |  |
+| 21 Dec | [Intern](https://dronacharya.ai/jobs/intern-ikea-bqp81eddem) | IKEA | Hyderabad, Telangana, India |  |
+| 21 Dec | [Sales Intern](https://dronacharya.ai/jobs/sales-intern-ge-aerospace-zkktpt1dmn) | GE Aerospace | New Delhi, Delhi, India |  |
+| 21 Dec | [Silicon Validation Engineer 1](https://dronacharya.ai/jobs/silicon-validation-engineer-1-tessolve-637mkwhrq0) | Tessolve | Visakhapatnam, Andhra Pradesh, India |  |
+| 20 Dec | [Summer Internships - 2027](https://dronacharya.ai/jobs/summer-internships-2027-kalpataru-1tytj32npn) | Kalpataru | Mumbai, Maharashtra, India |  |
+| 20 Dec | [Energy Market Intern](https://dronacharya.ai/jobs/energy-market-intern-icf-mfm7cmtse3) | ICF | New Delhi, India; Bangalore, Karnātaka, India |  |
+| 19 Dec | [Internship - PCB](https://dronacharya.ai/jobs/internship-pcb-tessolve-yca7gqayss) | Tessolve | Coimbatore, Tamil Nadu, India |  |
 | 18 Dec | [Intern - Business Growth(Broking) - Paytm Money](https://dronacharya.ai/jobs/intern-business-growth-broking-paytm-money-paytm-jgrvkdvfp5) | Paytm | Mumbai, Maharashtra; Bangalore, Karnataka |  |
 | 18 Dec | [Intern - Legal - Noida](https://dronacharya.ai/jobs/intern-legal-noida-paytm-payments-services-6h145y2awy) | Paytm Payments Services | Noida, Uttar Pradesh |  |
+| 18 Dec | [Business & AI Product Analyst Intern (Campus Drive)](https://dronacharya.ai/jobs/business-and-ai-product-analyst-intern-campus-drive-cyber-infrastructu-3sg3yz6t70) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
+| 18 Dec | [AI Growth & Digital Marketing Intern (Campus Drive)](https://dronacharya.ai/jobs/ai-growth-and-digital-marketing-intern-campus-drive-cyber-infrastructu-zg5czqjjww) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
+| 18 Dec | [HR & Talent Acquisition Intern (India)](https://dronacharya.ai/jobs/hr-and-talent-acquisition-intern-india-cyber-infrastructure-cis-j7h6pxmm1r) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
+| 18 Dec | [AI-Augmented QA & Test Automation Intern (Campus Drive)](https://dronacharya.ai/jobs/ai-augmented-qa-and-test-automation-intern-campus-drive-cyber-infrastr-v304j8b6kt) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
+| 18 Dec | [AI-First Trainee Software Engineer (Campus Drive)](https://dronacharya.ai/jobs/ai-first-trainee-software-engineer-campus-drive-cyber-infrastructure-c-pp7fapqdym) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
 | 17 Dec | [design intern](https://dronacharya.ai/jobs/design-intern-dr-reddy-s-laboratories-limited-fq88xeekbq) | Dr Reddy's Laboratories Limited | Hyderabad, TS, India |  |
 | 17 Dec | [Visual Design Intern](https://dronacharya.ai/jobs/visual-design-intern-phonepe-limited-2em1vcybk8) | PHONEPE LIMITED | Bengaluru, Karnataka, India |  |
 | 17 Dec | [Product Design Intern](https://dronacharya.ai/jobs/product-design-intern-phonepe-limited-trwa3a8194) | PHONEPE LIMITED | Bengaluru, Karnataka, India |  |
-| 17 Dec | [Investment Intern with Novo Holdings Asia (Based in Mumbai, India)](https://dronacharya.ai/jobs/investment-intern-with-novo-holdings-asia-based-in-mumbai-india-novo-h-p1akbcvm42) | Novo Holdings | Mumbai, Maharashtra, India |  |
-| 16 Dec | [Creative Interns](https://dronacharya.ai/jobs/creative-interns-hammoq-014xh1586g) | HAMMOQ | Ujjain, MADHYA PRADESH, India |  |
-| 16 Dec | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://dronacharya.ai/jobs/intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-2ww7acjtrh) | Paytm | Bengaluru, Karnataka |  |
-| 16 Dec | [Onboarding/ BGV Intern - Noida](https://dronacharya.ai/jobs/onboarding-bgv-intern-noida-paytm-payments-services-0f1t8r6zax) | Paytm Payments Services | Noida, Uttar Pradesh |  |
-| 15 Dec | [Video and Motion Design Intern](https://dronacharya.ai/jobs/video-and-motion-design-intern-inkle-h0q0djg7jt) | Inkle | Bengaluru, India |  |
-| 15 Dec | [Social Media Intern](https://dronacharya.ai/jobs/social-media-intern-vroutes-v8fxzrq4sw) | VROUTES | Bheemunipatnam, AP, India |  |
-| 15 Dec | [Intern - Agentic AI](https://dronacharya.ai/jobs/intern-agentic-ai-interview-kickstart-bxnrnts907) | Interview Kickstart | Remote - India |  |
-| 15 Dec | [AI Intern - 6 Months Onsite Internship](https://dronacharya.ai/jobs/ai-intern-6-months-onsite-internship-seekho-8evs1d5kkk) | Seekho | Bengaluru, Karnataka, India |  |
-| 14 Dec | [Intern-Engineering (VA)](https://dronacharya.ai/jobs/intern-engineering-va-ai-accountant-2vtczpmfbx) | AI Accountant | Bengaluru, Karnataka, India |  |
-| 10 Dec | [Technical Artist Intern](https://dronacharya.ai/jobs/technical-artist-intern-zynga-early-xpv4nrjhbn) | Zynga Early | Bengaluru, India |  |
-| 10 Dec | [Intern Art - Royal Lounge Casino](https://dronacharya.ai/jobs/intern-art-scopely-esvsshzhyy) | Scopely | IN - Bangalore, India |  |
-| 09 Dec | [Talent Operations Intern](https://dronacharya.ai/jobs/talent-operations-intern-weekday-kgfehb4qjq) | Weekday | India |  |
-| 09 Dec | [Producer - Intern](https://dronacharya.ai/jobs/producer-intern-zynga-early-1fgzj9b5xr) | Zynga Early | Bengaluru, India |  |
-| 09 Dec | [Finance Intern](https://dronacharya.ai/jobs/finance-intern-weekday-ai-4337n5ryvk) | Weekday AI | Mumbai, Maharashtra, India |  |
 
 [See all internships](INTERNSHIPS.md)
 

@@ -1,6 +1,6 @@
 # Remote fresher jobs and internships
 
-Updated 22 December 2026. 174 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 23 December 2026. 186 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
@@ -20,17 +20,27 @@ Updated 22 December 2026. 174 newest open roles, newest first. Each link opens t
 | 17 Nov | [SDR Intern](https://dronacharya.ai/jobs/sdr-intern-weekday-jrpddhksa5) | Weekday | Bengaluru |  |
 | 09 Nov | [Interview Coordination & No-Show Specialist Intern](https://dronacharya.ai/jobs/interview-coordination-and-no-show-specialist-intern-weekday-vpcag8bydb) | Weekday | India |  |
 | 28 Oct | [Graphic Design Intern](https://dronacharya.ai/jobs/graphic-design-intern-hire-hangar-2gz2wxzxb7) | Hire Hangar | South Africa; Egypt; Colombia; Peru; India; Philippines; Nicaragua; Ethiopia |  |
+| 08 Oct | [Software Engineering Intern](https://dronacharya.ai/jobs/software-engineering-intern-lupyd-snaakxha0y) | Lupyd | Bengaluru, Karnataka, India |  |
+| 08 Oct | [Growth & Marketing Intern](https://dronacharya.ai/jobs/growth-and-marketing-intern-lupyd-dnxdqd0p0a) | Lupyd | Bengaluru, Karnataka, India |  |
 | 01 Oct | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://dronacharya.ai/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-yawbaw645p) | Sapsol Technologies Inc | Pune Cantonment, Pune, India |  |
 | 17 Sep | [Hotel Development Intern India](https://dronacharya.ai/jobs/hotel-development-intern-india-kerten-hospitality-3fyvwkjcse) | Kerten Hospitality | New Delhi, India, Remote |  |
 | 17 Sep | [Founder’s Office Intern](https://dronacharya.ai/jobs/founder-s-office-intern-weekday-vndk5m9c0b) | Weekday | India |  |
+| 04 Sep | [Campus Recruiter](https://dronacharya.ai/jobs/campus-recruiter-fresh-prints-bhma89p0x9) | Fresh Prints | Hyderabad, India (Remote) |  |
 | 24 Aug | [Business Development Associate Intern](https://dronacharya.ai/jobs/business-development-associate-intern-weekday-tr8f5m3jr7) | Weekday | India |  |
 | 21 Aug | [Finance Intern - Remote](https://dronacharya.ai/jobs/finance-intern-remote-sprinto-7a91txn86h) | Sprinto | Remote (India) |  |
+| 18 Aug | [Entry Level of SAP Training - Paid](https://dronacharya.ai/jobs/entry-level-of-sap-training-paid-sapsol-technologies-inc-z1hd61zb3y) | Sapsol Technologies Inc | United States; Canada; India |  |
 | 17 Aug | [Graduate Programme - India (Remote)](https://dronacharya.ai/jobs/graduate-programme-india-remote-pricelabs-88w3mzbe1m) | PriceLabs | India |  |
+| 30 Jul | [Inside Sales Intern](https://dronacharya.ai/jobs/inside-sales-intern-fresh-prints-0hjd5w94bs) | Fresh Prints | India (Remote) |  |
 | 17 Jul | [Operations Associate Intern](https://dronacharya.ai/jobs/operations-associate-intern-weekday-ai-10z8pnf3mh) | Weekday AI | India |  |
 | 07 Jul | [Data Entry Intern](https://dronacharya.ai/jobs/data-entry-intern-weekday-eq4f4yp7x0) | Weekday | Bengaluru | ₹4,000 to ₹5,000 per month |
+| 31 May | [Vulnerability Research and Incident Response Intern](https://dronacharya.ai/jobs/vulnerability-research-and-incident-response-intern-halonex-labs-215pyady54) | Halonex Labs | Chennai \| Tirunelveli \| Remote, India |  |
 | 27 May | [Revenue & Operations Intern](https://dronacharya.ai/jobs/revenue-and-operations-intern-sprinto-5brz5km5ap) | Sprinto | Bengaluru |  |
-| 21 Apr | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://dronacharya.ai/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-v2r672c0w3) | Sapsol Technologies Inc | India Gate, New Delhi, India |  |
+| 21 Apr | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://dronacharya.ai/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-v2r672c0w3) | Sapsol Technologies Inc | India Gate, New Delhi, India; United States |  |
 | 15 Apr | [Trainee Technical Support Representative - Contract](https://dronacharya.ai/jobs/trainee-technical-support-representative-contract-side-ghf80s5cnp) | Side | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  |
+| 05 Apr | [Agent Engineer Intern - ZMatrix GL4 (Post-Quantum Cryptography)](https://dronacharya.ai/jobs/agent-engineer-intern-zmatrix-gl4-post-quantum-cryptography-halonex-la-77q0qxgz6z) | Halonex Labs | Remote / Hybrid / Tirunelveli, India |  |
+| 05 Apr | [Cloud Engineer Intern - ZMatrix GL4 (Post-Quantum Cryptography)](https://dronacharya.ai/jobs/cloud-engineer-intern-zmatrix-gl4-post-quantum-cryptography-halonex-la-dsm1s77fxw) | Halonex Labs | Tirunelveli, Tamil Nadu / Remote / Hybrid, India |  |
+| 11 Feb | [Full Stack Developer Trainee (Threat Intelligence)](https://dronacharya.ai/jobs/full-stack-developer-trainee-threat-intelligence-halonex-labs-7xw05wpg79) | Halonex Labs | Tirunelveli, India \| Remote, India |  |
+| 11 Feb | [Cybersecurity Analyst Intern (Threat & Adversary Intelligence)](https://dronacharya.ai/jobs/cybersecurity-analyst-intern-threat-and-adversary-intelligence-halonex-fngxp5bek8) | Halonex Labs | Tirunelveli, India \| Remote, India |  |
 | 08 Jan | [Account Manager Intern](https://dronacharya.ai/jobs/account-manager-intern-weekday-ai-h6t5zvp65f) | Weekday AI | India |  |
 |  | [SDE Intern (Junior Python Developer)](https://dronacharya.ai/jobs/sde-intern-junior-python-developer-abex-excellence-pvt-ltd-6rmtgdfnht) | ABEX Excellence Pvt Ltd | Chennai, Tamil Nadu, India, Remote |  |
 |  | [AI Engineer Intern](https://dronacharya.ai/jobs/ai-engineer-intern-bridge-it-5dj6dv6dnz) | Bridge-it | Delhi, India, Remote |  |
@@ -178,5 +188,7 @@ Updated 22 December 2026. 174 newest open roles, newest first. Each link opens t
 |  | [Video Content Creator - Internship](https://dronacharya.ai/jobs/video-content-creator-internship-sperax-wymwpgg2be) | Sperax | Bengaluru, KA, India, Remote |  |
 | 02 Dec | [Sales Intern](https://dronacharya.ai/jobs/sales-intern-weekday-9b5fjd2psf) | Weekday | Bengaluru | ₹1.2 to 3 LPA |
 | 19 Aug | [Software Engineer Intern](https://dronacharya.ai/jobs/software-engineer-intern-weekday-7qgebvxq4z) | Weekday | Bengaluru | ₹3 to 6 LPA |
+| 31 Aug | [Activations and amp Campaigns Intern](https://dronacharya.ai/jobs/activations-and-amp-campaigns-intern-lucidya-kk5rr2j89w) | Lucidya | Riyadh, Riyadh Province, Saudi Arabia; India; Egypt |  |
+| 31 Aug | [Customer Marketing & Product Marketing Knowledge Intern](https://dronacharya.ai/jobs/customer-marketing-and-amp-product-marketing-knowledge-intern-lucidya-1g0d16n45k) | Lucidya | Saudi Arabia; India; Egypt |  |
 
 [Back to all lists](README.md)

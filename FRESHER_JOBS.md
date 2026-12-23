@@ -1,27 +1,47 @@
 # Fresher and graduate jobs in India
 
-Updated 22 December 2026. 171 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 23 December 2026. 207 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 23 Dec | [Management Trainee, RCM](https://dronacharya.ai/jobs/management-trainee-rcm-neolytix-jq2ttsv8fp) | Neolytix | Gurugram, Haryana, India |  |
+| 23 Dec | [Platform Operations - Management Trainee](https://dronacharya.ai/jobs/platform-operations-management-trainee-neolytix-9fj3mhtjcc) | Neolytix | Gurugram, Haryana, India |  |
+| 22 Dec | [Apprentice](https://dronacharya.ai/jobs/apprentice-cadila-pharmaceuticals-vk9gz19x9e) | Cadila Pharmaceuticals | Ankleshwar, India |  |
+| 22 Dec | [Young Apprentice - C00 - MUMBAI](https://dronacharya.ai/jobs/young-apprentice-c00-mumbai-citi-yhw78y1rcs) | Citi | Mumbai, MH, India |  |
+| 22 Dec | [Management Trainee](https://dronacharya.ai/jobs/management-trainee-cadila-pharmaceuticals-77fz180yh6) | Cadila Pharmaceuticals | Dholka, India |  |
+| 22 Dec | [Apprentice](https://dronacharya.ai/jobs/apprentice-cadila-pharmaceuticals-e7hb3hx3xs) | Cadila Pharmaceuticals | Dholka, India |  |
+| 22 Dec | [Apprentice](https://dronacharya.ai/jobs/apprentice-cadila-pharmaceuticals-6f6naftsbk) | Cadila Pharmaceuticals | Jammu (Plant), India |  |
+| 22 Dec | [Apprentice- Procurement](https://dronacharya.ai/jobs/apprentice-procurement-innovaccer-analytics-mvhervv714) | Innovaccer Analytics | Noida, Uttar Pradesh, India |  |
 | 21 Dec | [MBA/BBA marketing Freshers - IT Sales Field Marketing](https://dronacharya.ai/jobs/mba-bba-marketing-freshers-it-sales-field-marketing-infasta-8ew8xd5fc9) | Infasta | Hyderabad, TS, India |  |
 | 21 Dec | [HR Trainee](https://dronacharya.ai/jobs/hr-trainee-smiths-group-eg6tscey9h) | Smiths Group | Pune, MH, India |  |
 | 21 Dec | [International Sales Process(Voice) - Fresher and Experienced both apply](https://dronacharya.ai/jobs/international-sales-process-voice-fresher-and-experienced-both-apply-e-8zmmkp4kvv) | Eclick Softwares and Solutions Pvt Ltd | Kolkata, WB, India | ₹14,000 to ₹16,000 per month |
+| 21 Dec | [Learning Designer & Early Career Programs](https://dronacharya.ai/jobs/learning-designer-and-early-career-programs-cargill-6288y9ewkh) | Cargill | Bangalore, Karnataka, India |  |
 | 18 Dec | [Robotics Engineer Freshers](https://dronacharya.ai/jobs/robotics-engineer-freshers-playto-labs-hd0fem2svq) | Playto Labs | Bengaluru, KA, India |  |
 | 18 Dec | [Trainee Security Analyst](https://dronacharya.ai/jobs/trainee-security-analyst-proarch-c7x66k4s1t) | ProArch | Hyderabad, Telangana, India |  |
+| 18 Dec | [Trainee Field Officer](https://dronacharya.ai/jobs/trainee-field-officer-cadila-pharmaceuticals-pnjag6ne44) | Cadila Pharmaceuticals | Chandigarh, India |  |
+| 18 Dec | [Apprentice](https://dronacharya.ai/jobs/apprentice-cadila-pharmaceuticals-c36yjkvdv5) | Cadila Pharmaceuticals | Kadi, India |  |
+| 17 Dec | [Apprentice](https://dronacharya.ai/jobs/apprentice-cadila-pharmaceuticals-dtymmvkzn3) | Cadila Pharmaceuticals | Mumbai, India |  |
+| 17 Dec | [Management Trainee](https://dronacharya.ai/jobs/management-trainee-cadila-pharmaceuticals-kp8h3a7ad0) | Cadila Pharmaceuticals | Bhat, India |  |
 | 15 Dec | [Business Associate - Freshers 2026/27 Grads or up to 1 Yr of Experience](https://dronacharya.ai/jobs/business-associate-freshers-2026-27-grads-or-up-to-1-yr-of-experience-wcemaqbrk5) | Seekho | Bengaluru, Karnataka, India |  |
+| 15 Dec | [Young Apprentice - Company Secretary (CS)](https://dronacharya.ai/jobs/young-apprentice-company-secretary-cs-citi-pd4yv4q9cw) | Citi | Mumbai, MH, India |  |
+| 15 Dec | [Sales Executive - Home Loan & LAP Field Sales \| Freshers Welcome](https://dronacharya.ai/jobs/sales-executive-home-loan-and-lap-field-sales-freshers-welcome-swaraaj-adpmegrx6k) | Swaraaj Consultancy | Ahmedabad, Gujarat, India; Gandhinagar, Gujarat, India | ₹1.8 to 2.4 LPA |
+| 14 Dec | [Citi India Apprenticeship Program - Investment Banking](https://dronacharya.ai/jobs/citi-india-apprenticeship-program-investment-banking-citi-0n3bvyf9j1) | Citi | Mumbai, MH, India |  |
+| 14 Dec | [Trainee](https://dronacharya.ai/jobs/trainee-cadila-pharmaceuticals-ynfxg02sp4) | Cadila Pharmaceuticals | Ankleshwar, India |  |
 | 11 Dec | [Management Trainee- Marketing](https://dronacharya.ai/jobs/management-trainee-marketing-sika-ag-0k7gy9e3yt) | Sika AG | Navi Mumbai, MH, India |  |
 | 10 Dec | [Engineer - Trainee, Structures](https://dronacharya.ai/jobs/engineer-trainee-structures-ramboll-kx923rmy02) | Ramboll | Gurugram, India |  |
 | 10 Dec | [HR Trainee - Recruitment & HR Operations](https://dronacharya.ai/jobs/hr-trainee-recruitment-and-hr-operations-eurofins-265rw120hh) | Eurofins | Bengaluru, KA, India |  |
 | 10 Dec | [Management Trainee- Target Market Management](https://dronacharya.ai/jobs/management-trainee-target-market-management-sika-ag-634chs96h5) | Sika AG | Navi Mumbai, MH, India |  |
 | 09 Dec | [Trainee - Computer Vision Engineer](https://dronacharya.ai/jobs/trainee-computer-vision-engineer-kitron-4r6rq1kysc) | Kitron | Chennai, India |  |
+| 09 Dec | [Recruiter Fresher](https://dronacharya.ai/jobs/recruiter-fresher-swaraaj-consultancy-q73y589kjf) | Swaraaj Consultancy | Ahmedabad, Gujarat, India | ₹1.5 to 2 LPA |
 | 08 Dec | [Jr. Content Manager (Freshers can Apply / Entry Level Hiring)](https://dronacharya.ai/jobs/jr-content-manager-freshers-can-apply-entry-level-hiring-wpp-productio-10801s99a5) | WPP Production | Hyderabad, India |  |
 | 08 Dec | [Trainee - Component Engineer](https://dronacharya.ai/jobs/trainee-component-engineer-kitron-jz13349yxq) | Kitron | Chennai, India |  |
+| 08 Dec | [Sales Trainee - Varanasi](https://dronacharya.ai/jobs/sales-trainee-varanasi-castrol-zbq37yy4cc) | Castrol | India - Varanasi |  |
 | 08 Dec | [Trainee Healthcare Recruiter](https://dronacharya.ai/jobs/trainee-healthcare-recruiter-cynet-corp-t7aznsht5k) | Cynet Corp | Dehradun, Uttarakhand, India; Mohali, Haryana, India |  |
 | 07 Dec | [Trainee Di Colorist](https://dronacharya.ai/jobs/trainee-di-colorist-futureworks-studios-private-limited-7q425ry810) | FutureWorks Studios Private Limited | Mumbai | ₹12,000 to ₹25,000 per month |
 | 03 Dec | [Trainee - Finance](https://dronacharya.ai/jobs/trainee-finance-eurofins-20hqqkdfzb) | Eurofins | Bengaluru, KA, India |  |
 | 02 Dec | [Trainee - BIM, Civil Structures, REC](https://dronacharya.ai/jobs/trainee-bim-civil-structures-rec-ramboll-mgtprq0tk3) | Ramboll | Gurugram, India |  |
 | 02 Dec | [Accounting Apprentice (4PM to 1AM IST Shift)](https://dronacharya.ai/jobs/accounting-apprentice-4pm-to-1am-ist-shift-glean-2y745wfqaq) | Glean | Bangalore, India |  |
+| 02 Dec | [Analog/Mixed-Signal Design Apprenticeship](https://dronacharya.ai/jobs/analog-mixed-signal-design-apprenticeship-synopsys-qey055y7xk) | Synopsys | Hyderabad, India |  |
 | 01 Dec | [Management Trainee - Chartered Accountant (Manufacturing / Oil and Gas)](https://dronacharya.ai/jobs/management-trainee-chartered-accountant-manufacturing-oil-and-gas-zeec-4n96st2z5j) | Zeeco | Mumbai, Maharashtra |  |
 | 01 Dec | [Panel Helpdesk Trainee (Voice)](https://dronacharya.ai/jobs/panel-helpdesk-trainee-voice-sago-af89krc462) | Sago | Gurugram, Haryana, India |  |
 | 30 Nov | [IN\_RBIC\_Sr. Executive / Assistant Manager - Training Academy & Trainee Engagement](https://dronacharya.ai/jobs/in-rbic-sr-executive-assistant-manager-training-academy-and-trainee-en-es7qw0rzbf) | Bosch Group | Pune, Maharashtra, India |  |
@@ -31,13 +51,16 @@ Updated 22 December 2026. 171 newest open roles, newest first. Each link opens t
 | 27 Nov | [Management Trainee](https://dronacharya.ai/jobs/management-trainee-digitals-ai-inc-k36r2kskn2) | Digitals AI Inc | Hyderabad, Telangana, India |  |
 | 27 Nov | [Management Trainee (BBA/MBA)](https://dronacharya.ai/jobs/management-trainee-bba-mba-digitals-ai-inc-pq7dm6x8r7) | Digitals AI Inc | Hyderabad, Telangana, India |  |
 | 27 Nov | [Trainee Technical Support Representative - Freelancer /Talent Pool](https://dronacharya.ai/jobs/trainee-technical-support-representative-freelancer-talent-pool-side-pmda4eg23v) | Side | Bengaluru, Karnataka, India |  |
+| 19 Nov | [Travel Sales Executive - Tele Calling & Chat Support \| Freshers \| Ahmedabad](https://dronacharya.ai/jobs/travel-sales-executive-tele-calling-and-chat-support-freshers-ahmedaba-gz9v94a1h6) | Swaraaj Consultancy | Ahmedabad, Gujarat, India | ₹2.2 to 3.6 LPA |
 | 18 Nov | [Business Development Associate (Freshers)](https://dronacharya.ai/jobs/business-development-associate-freshers-playto-labs-t4vtgde4ep) | Playto Labs | bangalore, Karnataka, India |  |
 | 18 Nov | [Business Development Associate (Fresher)](https://dronacharya.ai/jobs/business-development-associate-fresher-playto-labs-sdqv5kbarp) | Playto Labs | Bangalore, Karnataka, India |  |
 | 18 Nov | [Business Development Representative (Fresher)](https://dronacharya.ai/jobs/business-development-representative-fresher-playto-labs-4h8cbyk1ex) | Playto Labs | Bengaluru, Karnataka, India |  |
 | 18 Nov | [Apprentice - Clinical Informatics](https://dronacharya.ai/jobs/apprentice-clinical-informatics-innovaccer-analytics-t9vwbge6hr) | Innovaccer Analytics | Noida, Uttar Pradesh, India |  |
 | 18 Nov | [Apprentice- Talent Acquisition Operations](https://dronacharya.ai/jobs/apprentice-talent-acquisition-operations-innovaccer-analytics-ycg6zav15s) | Innovaccer Analytics | Noida, Uttar Pradesh, India |  |
+| 16 Nov | [Graduate Engineer Trainee](https://dronacharya.ai/jobs/graduate-engineer-trainee-pentair-24q03a1kd7) | Pentair | Goa, India |  |
 | 13 Nov | [Associate Technology Consultant - Galaxy Graduate Program](https://dronacharya.ai/jobs/associate-technology-consultant-galaxy-graduate-program-celonis-5kttaeyxbq) | Celonis | Bangalore, India |  |
 | 12 Nov | [Apprentice - Engineer](https://dronacharya.ai/jobs/apprentice-engineer-qad-inc-r77j9sy6gj) | QAD, Inc. | Mumbai, India |  |
+| 31 Oct | [GOglobal Trainee R&D CMS, Healthcare](https://dronacharya.ai/jobs/goglobal-trainee-r-and-d-cms-healthcare-merck-kgaa-4aekf10wne) | Merck KGaA | Bangalore, Karnataka, India |  |
 | 30 Oct | [Apprentice, Internal Communications](https://dronacharya.ai/jobs/apprentice-internal-communications-connor-clark-and-lunn-financial-gro-dcjbza5vb5) | Connor, Clark & Lunn Financial Group Ltd. | Gurugram, Haryana, India |  |
 | 30 Oct | [Apprentice, IT Operations](https://dronacharya.ai/jobs/apprentice-it-operations-connor-clark-and-lunn-financial-group-ltd-sn0tf2ytfc) | Connor, Clark & Lunn Financial Group Ltd. | Gurugram, Haryana, India |  |
 | 29 Oct | [Management Trainee - Target Market Management](https://dronacharya.ai/jobs/management-trainee-target-market-management-sika-ag-6rfddn1wcd) | Sika AG | Delhi, DL, India |  |
@@ -66,6 +89,7 @@ Updated 22 December 2026. 171 newest open roles, newest first. Each link opens t
 | 15 Sep | [Diploma Engineering Trainee](https://dronacharya.ai/jobs/diploma-engineering-trainee-konecranes-j23x8279wc) | Konecranes | Vadodara, India |  |
 | 11 Sep | [Accounts Trainee - Vessel Accounting](https://dronacharya.ai/jobs/accounts-trainee-vessel-accounting-bernhard-schulte-shipmanagement-hq81sp7zsd) | Bernhard Schulte Shipmanagement | Mumbai, India |  |
 | 07 Sep | [Field Sales Executive- B2B Bangalore South (Freshers can Apply)](https://dronacharya.ai/jobs/field-sales-executive-b2b-bangalore-south-freshers-can-apply-rentokil-4xbhpvgb9c) | Rentokil Initial | Bengaluru, Karnataka, India |  |
+| 04 Sep | [Campus Recruiter](https://dronacharya.ai/jobs/campus-recruiter-fresh-prints-bhma89p0x9) | Fresh Prints | Hyderabad, India (Remote) |  |
 | 03 Sep | [DET Electrical - Trainee, Gujarat](https://dronacharya.ai/jobs/det-electrical-trainee-gujarat-konecranes-qtfem28q0d) | Konecranes | Vadodara, India |  |
 | 03 Sep | [Graduate Trainee Engineer](https://dronacharya.ai/jobs/graduate-trainee-engineer-castolin-eutectic-p57hcq4wv0) | Castolin Eutectic | North India |  |
 | 31 Aug | [Diploma Engineer Trainee (DET)](https://dronacharya.ai/jobs/diploma-engineer-trainee-det-konecranes-nksq1ckxqx) | Konecranes | New Delhi, India |  |
@@ -73,12 +97,17 @@ Updated 22 December 2026. 171 newest open roles, newest first. Each link opens t
 | 28 Aug | [Trainee Test Engineer (HYD)](https://dronacharya.ai/jobs/trainee-test-engineer-hyd-side-4e3wd8w5hk) | Side | Hyderabad, Telangana, India |  |
 | 24 Aug | [Diploma Engineer Trainee, Service Engineer](https://dronacharya.ai/jobs/diploma-engineer-trainee-service-engineer-konecranes-cjrssjy5dw) | Konecranes | Hyderabad, India |  |
 | 20 Aug | [Trainee Analyst](https://dronacharya.ai/jobs/trainee-analyst-shift-5k23qjnyk9) | Shift | India |  |
+| 18 Aug | [Entry Level of SAP Training - Paid](https://dronacharya.ai/jobs/entry-level-of-sap-training-paid-sapsol-technologies-inc-z1hd61zb3y) | Sapsol Technologies Inc | United States; Canada; India |  |
 | 17 Aug | [Graduate Programme - India (Remote)](https://dronacharya.ai/jobs/graduate-programme-india-remote-pricelabs-88w3mzbe1m) | PriceLabs | India |  |
 | 14 Aug | [Industrial Trainee - Finance & Accounting](https://dronacharya.ai/jobs/industrial-trainee-finance-and-accounting-sigmoid-vbq85k830z) | Sigmoid | Bengaluru, Karnataka, India |  |
 | 13 Aug | [Graduate Engineer Trainee,Order Management](https://dronacharya.ai/jobs/graduate-engineer-trainee-order-management-konecranes-9chmscfmaz) | Konecranes | Pune, India |  |
+| 10 Aug | [Trainee, Design Engineer ( Power Electronics / High Voltage Engineering)](https://dronacharya.ai/jobs/trainee-design-engineer-power-electronics-high-voltage-engineering-nkt-nkf3xm1qkg) | NKT | Chennai |  |
+| 04 Aug | [Supervisor Trainee](https://dronacharya.ai/jobs/supervisor-trainee-titan-company-sr6xjppa62) | Titan Company | Hosur, Tamil Nadu, India |  |
+| 01 Jul | [Apprentice- HR](https://dronacharya.ai/jobs/apprentice-hr-five9-jwt04p4nq1) | Five9 | India, Bengaluru (Hybrid) |  |
 | 30 Jun | [Corporate Sales - Trainee ( Freshers)](https://dronacharya.ai/jobs/corporate-sales-trainee-freshers-kredx-bsjs2ck49q) | Kredx | Bengaluru, KA, India |  |
 | 22 Apr | [Management Trainee](https://dronacharya.ai/jobs/management-trainee-sika-ag-hsex4mnab4) | Sika AG | Navi Mumbai, MH, India |  |
-| 21 Apr | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://dronacharya.ai/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-v2r672c0w3) | Sapsol Technologies Inc | India Gate, New Delhi, India |  |
+| 21 Apr | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://dronacharya.ai/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-v2r672c0w3) | Sapsol Technologies Inc | India Gate, New Delhi, India; United States |  |
+| 17 Apr | [Diploma Engineering Trainee (DET)- Mechanical](https://dronacharya.ai/jobs/diploma-engineering-trainee-det-mechanical-praxis-consultants-vb71mb9acp) | Praxis Consultants | Bavla, Ahmedabad |  |
 | 15 Apr | [Trainee Technical Support Representative - Contract](https://dronacharya.ai/jobs/trainee-technical-support-representative-contract-side-ghf80s5cnp) | Side | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  |
 | 13 Apr | [Management Trainee](https://dronacharya.ai/jobs/management-trainee-sika-ag-47mm891bpp) | Sika AG | Mumbai, MH, India |  |
 | 06 Feb | [Operator Engineer Trainee](https://dronacharya.ai/jobs/operator-engineer-trainee-senior-plc-t0f1f419sw) | Senior plc | Gurgaon, Haryana, India |  |
@@ -174,6 +203,13 @@ Updated 22 December 2026. 171 newest open roles, newest first. Each link opens t
 |  | [AI Evalutor (FRESHER)](https://dronacharya.ai/jobs/ai-evalutor-fresher-nexgen-hiring-experts-s11363xvsn) | NexGen Hiring Experts | Bangalore, Karnataka, India |  |
 |  | [Customer Support Associate - Agility Process (Freshers Welcome)](https://dronacharya.ai/jobs/customer-support-associate-agility-process-freshers-welcome-nexgen-hir-gpy121bmbp) | NexGen Hiring Experts | Vizag, Andhra Pradesh, India |  |
 |  | [Customer Support Associate - Sikhar Process (Freshers Welcome)](https://dronacharya.ai/jobs/customer-support-associate-sikhar-process-freshers-welcome-nexgen-hiri-c0p48rftmf) | NexGen Hiring Experts | Vizag, Andhra Pradesh, India |  |
+|  | [Graduate Engineering Trainee / Diploma Engineering Trainee (Civil / Construction)](https://dronacharya.ai/jobs/graduate-engineering-trainee-diploma-engineering-trainee-civil-constru-gyz1rgtef0) | Sree Subhiksha Housing and Enterprises | Vadapalani, Chennai, Tamil Nadu, India |  |
+| 22 Dec | [Apprenticeship Trainee](https://dronacharya.ai/jobs/apprenticeship-trainee-sri-hara-solutions-c92zbzhr4n) | Sri Hara Solutions | Sricity, Tirupathi, India |  |
+| 15 Dec | [Apprenticeship Trainee](https://dronacharya.ai/jobs/apprenticeship-trainee-sri-hara-solutions-jkdcptbarc) | Sri Hara Solutions | Hyderabad, India |  |
+| 27 Nov | [Industrial Trainee-Banking](https://dronacharya.ai/jobs/industrial-trainee-banking-jakson-group-3rfv7bjnc6) | Jakson Group | Noida, Uttar Pradesh, India |  |
+| 20 Sep | [NAPS Trainee - Male Candidates only](https://dronacharya.ai/jobs/naps-trainee-male-candidates-only-sri-hara-solutions-rxarymb70m) | Sri Hara Solutions | Penukonda, Anantapur, India |  |
+| 15 Dec | [Apprenticeship Trainee](https://dronacharya.ai/jobs/apprenticeship-trainee-sri-hara-solutions-p4g1en9mvy) | Sri Hara Solutions | Chennai, India |  |
+| 31 Oct | [Trainee Engineer - PTIN EN-M I&S-S (Kolkata, Location)](https://dronacharya.ai/jobs/trainee-engineer-ptin-en-m-i-and-s-s-kolkata-location-primetals-techno-8qkm8hw519) | Primetals Technologies | Kolkata, West Bengal, India |  |
 |  | [Embedded Engineer FRESHER](https://dronacharya.ai/jobs/embedded-engineer-fresher-jobskey-consultancy-h564qtskvq) | Jobskey Consultancy | Hyderabad, TS, India |  |
 
 [Back to all lists](README.md)
