@@ -1,12 +1,16 @@
 # Remote fresher jobs and internships
 
-Updated 23 December 2026. 186 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 24 December 2026. 200 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 23 Dec | [Apprentice Software Engineer](https://dronacharya.ai/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
+| 23 Dec | [Summer 2027 Intern- Technical Support](https://dronacharya.ai/jobs/summer-2027-intern-technical-support-salesforce-fm7c9jyshk) | Salesforce | Bangalore, India |  |
+| 23 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-wkjgj20z32) | Genpact | India |  |
 | 18 Dec | [Trainee Security Analyst](https://dronacharya.ai/jobs/trainee-security-analyst-proarch-c7x66k4s1t) | ProArch | Hyderabad, Telangana, India |  |
 | 16 Dec | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://dronacharya.ai/jobs/intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-2ww7acjtrh) | Paytm | Bengaluru, Karnataka |  |
 | 15 Dec | [Intern - Agentic AI](https://dronacharya.ai/jobs/intern-agentic-ai-interview-kickstart-bxnrnts907) | Interview Kickstart | Remote - India |  |
+| 14 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-fvd2pxqzv3) | Genpact | Kolkata, India |  |
 | 09 Dec | [Talent Operations Intern](https://dronacharya.ai/jobs/talent-operations-intern-weekday-kgfehb4qjq) | Weekday | India |  |
 | 04 Dec | [Technical Support-Internship](https://dronacharya.ai/jobs/technical-support-internship-cuculus-india-4sedgs58v3) | Cuculus India | Remote India; India |  |
 | 02 Dec | [Growth Intern](https://dronacharya.ai/jobs/growth-intern-atlys-tddqqeex1x) | Atlys | India |  |
@@ -30,7 +34,9 @@ Updated 23 December 2026. 186 newest open roles, newest first. Each link opens t
 | 21 Aug | [Finance Intern - Remote](https://dronacharya.ai/jobs/finance-intern-remote-sprinto-7a91txn86h) | Sprinto | Remote (India) |  |
 | 18 Aug | [Entry Level of SAP Training - Paid](https://dronacharya.ai/jobs/entry-level-of-sap-training-paid-sapsol-technologies-inc-z1hd61zb3y) | Sapsol Technologies Inc | United States; Canada; India |  |
 | 17 Aug | [Graduate Programme - India (Remote)](https://dronacharya.ai/jobs/graduate-programme-india-remote-pricelabs-88w3mzbe1m) | PriceLabs | India |  |
+| 13 Aug | [Talent Acquisition Intern](https://dronacharya.ai/jobs/talent-acquisition-intern-sprinto-4av3rpqj1x) | Sprinto | Bengaluru |  |
 | 30 Jul | [Inside Sales Intern](https://dronacharya.ai/jobs/inside-sales-intern-fresh-prints-0hjd5w94bs) | Fresh Prints | India (Remote) |  |
+| 20 Jul | [Software Engineer Intern - Node.js](https://dronacharya.ai/jobs/software-engineer-intern-node-js-tecell-2vnrfq3ab0) | Tecell | Remote or Bangalore office, India |  |
 | 17 Jul | [Operations Associate Intern](https://dronacharya.ai/jobs/operations-associate-intern-weekday-ai-10z8pnf3mh) | Weekday AI | India |  |
 | 07 Jul | [Data Entry Intern](https://dronacharya.ai/jobs/data-entry-intern-weekday-eq4f4yp7x0) | Weekday | Bengaluru | ₹4,000 to ₹5,000 per month |
 | 31 May | [Vulnerability Research and Incident Response Intern](https://dronacharya.ai/jobs/vulnerability-research-and-incident-response-intern-halonex-labs-215pyady54) | Halonex Labs | Chennai \| Tirunelveli \| Remote, India |  |
@@ -41,7 +47,15 @@ Updated 23 December 2026. 186 newest open roles, newest first. Each link opens t
 | 05 Apr | [Cloud Engineer Intern - ZMatrix GL4 (Post-Quantum Cryptography)](https://dronacharya.ai/jobs/cloud-engineer-intern-zmatrix-gl4-post-quantum-cryptography-halonex-la-dsm1s77fxw) | Halonex Labs | Tirunelveli, Tamil Nadu / Remote / Hybrid, India |  |
 | 11 Feb | [Full Stack Developer Trainee (Threat Intelligence)](https://dronacharya.ai/jobs/full-stack-developer-trainee-threat-intelligence-halonex-labs-7xw05wpg79) | Halonex Labs | Tirunelveli, India \| Remote, India |  |
 | 11 Feb | [Cybersecurity Analyst Intern (Threat & Adversary Intelligence)](https://dronacharya.ai/jobs/cybersecurity-analyst-intern-threat-and-adversary-intelligence-halonex-fngxp5bek8) | Halonex Labs | Tirunelveli, India \| Remote, India |  |
+| 06 Feb | [Sales & Marketing Intern](https://dronacharya.ai/jobs/sales-and-marketing-intern-woohl-vyh9wfw92v) | Woohl | Remote (India), India |  |
 | 08 Jan | [Account Manager Intern](https://dronacharya.ai/jobs/account-manager-intern-weekday-ai-h6t5zvp65f) | Weekday AI | India |  |
+| 27 Nov | [Research Engineer Intern (Multimodal LLM)](https://dronacharya.ai/jobs/research-engineer-intern-multimodal-llm-tether-operations-limited-evssdqpm2z) | Tether Operations Limited | United Kindom; The Netherlands, Amsterdam; Argentina, Buenos Aires; Greece, Athens; India, Bangalore; Banglade |  |
+| 18 Nov | [Sales Operations (Intern)](https://dronacharya.ai/jobs/sales-operations-intern-mactores-vpmkdf716z) | Mactores | Mumbai, MH |  |
+| 08 Jun | [Engineering Intern - Gen AI for FP&A Platform](https://dronacharya.ai/jobs/engineering-intern-gen-ai-for-fp-and-a-platform-drivetrain-29dg449twm) | Drivetrain | India |  |
+| 12 Mar | [Data Entry Intern](https://dronacharya.ai/jobs/data-entry-intern-weekday-ai-pzmfcfmwjy) | Weekday AI | India |  |
+| 10 Jun | [Quality Assurance Engineering (QAE) - Intern](https://dronacharya.ai/jobs/quality-assurance-engineering-qae-intern-drivetrain-gyy9jy6fq1) | Drivetrain | India |  |
+| 29 Nov | [Entry-Level SAP Consultant](https://dronacharya.ai/jobs/entry-level-sap-consultant-sapsol-technologies-inc-8gp7g38vr3) | Sapsol Technologies Inc | Surat, Gujarat, India |  |
+| 08 Mar | [HR Recruitment (Intern)](https://dronacharya.ai/jobs/hr-recruitment-intern-mactores-t4n22xb80k) | Mactores | Mumbai, MH |  |
 |  | [SDE Intern (Junior Python Developer)](https://dronacharya.ai/jobs/sde-intern-junior-python-developer-abex-excellence-pvt-ltd-6rmtgdfnht) | ABEX Excellence Pvt Ltd | Chennai, Tamil Nadu, India, Remote |  |
 |  | [AI Engineer Intern](https://dronacharya.ai/jobs/ai-engineer-intern-bridge-it-5dj6dv6dnz) | Bridge-it | Delhi, India, Remote |  |
 |  | [SDET Internship](https://dronacharya.ai/jobs/sdet-internship-bridge-it-z7mvec2rt1) | Bridge-it | Bangalore, Karnataka, India, Remote |  |
