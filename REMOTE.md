@@ -1,13 +1,15 @@
 # Remote fresher jobs and internships
 
-Updated 24 December 2026. 200 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 25 December 2026. 202 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
-| 23 Dec | [Apprentice Software Engineer](https://dronacharya.ai/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
+| 24 Dec | [Apprentice Software Engineer](https://dronacharya.ai/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
+| 24 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-5q439scpzy) | Genpact | India |  |
 | 23 Dec | [Summer 2027 Intern- Technical Support](https://dronacharya.ai/jobs/summer-2027-intern-technical-support-salesforce-fm7c9jyshk) | Salesforce | Bangalore, India |  |
-| 23 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-wkjgj20z32) | Genpact | India |  |
+| 21 Dec | [Contractor-Product Support Intern](https://dronacharya.ai/jobs/contractor-product-support-intern-veradigm-gkhqm2a703) | Veradigm | Pune, India |  |
 | 18 Dec | [Trainee Security Analyst](https://dronacharya.ai/jobs/trainee-security-analyst-proarch-c7x66k4s1t) | ProArch | Hyderabad, Telangana, India |  |
+| 18 Dec | [Product Support Intern](https://dronacharya.ai/jobs/product-support-intern-veradigm-0w6qzm3ret) | Veradigm | Pune, India |  |
 | 16 Dec | [Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)](https://dronacharya.ai/jobs/intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-2ww7acjtrh) | Paytm | Bengaluru, Karnataka |  |
 | 15 Dec | [Intern - Agentic AI](https://dronacharya.ai/jobs/intern-agentic-ai-interview-kickstart-bxnrnts907) | Interview Kickstart | Remote - India |  |
 | 14 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-fvd2pxqzv3) | Genpact | Kolkata, India |  |
@@ -19,8 +21,8 @@ Updated 24 December 2026. 200 newest open roles, newest first. Each link opens t
 | 28 Nov | [Technical Recruiter Intern - Remote](https://dronacharya.ai/jobs/technical-recruiter-intern-remote-clanx-2r5pz8k94t) | CLANX | Mumbai |  |
 | 28 Nov | [Social Media Intern (Instagram) - Remote](https://dronacharya.ai/jobs/social-media-intern-instagram-remote-clanx-hmf3z2eqbm) | CLANX | India - Remote |  |
 | 27 Nov | [Trainee Technical Support Representative - Freelancer /Talent Pool](https://dronacharya.ai/jobs/trainee-technical-support-representative-freelancer-talent-pool-side-pmda4eg23v) | Side | Bengaluru, Karnataka, India |  |
-| 26 Nov | [Intern - Software Development Engineer (Backend)](https://dronacharya.ai/jobs/intern-software-development-engineer-backend-interview-kickstart-e5ektnd9c6) | Interview Kickstart | Remote - India |  |
 | 19 Nov | [Intern - Java](https://dronacharya.ai/jobs/intern-java-rmgx-technologies-llp-166xh625bm) | RMgX Technologies LLP | Gurugram, HR, India | ₹18,000 to ₹30,000 per month |
+| 18 Nov | [B2B Custom Recruiting (Freshers)](https://dronacharya.ai/jobs/b2b-custom-recruiting-freshers-dynata-5fqgxgb3vy) | Dynata | India |  |
 | 17 Nov | [SDR Intern](https://dronacharya.ai/jobs/sdr-intern-weekday-jrpddhksa5) | Weekday | Bengaluru |  |
 | 09 Nov | [Interview Coordination & No-Show Specialist Intern](https://dronacharya.ai/jobs/interview-coordination-and-no-show-specialist-intern-weekday-vpcag8bydb) | Weekday | India |  |
 | 28 Oct | [Graphic Design Intern](https://dronacharya.ai/jobs/graphic-design-intern-hire-hangar-2gz2wxzxb7) | Hire Hangar | South Africa; Egypt; Colombia; Peru; India; Philippines; Nicaragua; Ethiopia |  |
