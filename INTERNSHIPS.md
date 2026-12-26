@@ -1,9 +1,12 @@
 # Internships in India
 
-Updated 25 December 2026. 300 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 26 December 2026. 300 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 26 Dec | [PhD Intern - Thermal System Design Engineer](https://dronacharya.ai/jobs/phd-intern-thermal-system-design-engineer-ge-aerospace-4qwybc169y) | GE Aerospace | Bengaluru, Karnātaka, India |  |
+| 25 Dec | [Data Analyst Intern](https://dronacharya.ai/jobs/data-analyst-intern-voy-5fb4vy2d6e) | Voy | New Delhi |  |
+| 25 Dec | [Intern - Pricing](https://dronacharya.ai/jobs/intern-pricing-reinsurance-group-of-america-pm64feba3w) | Reinsurance Group of America | Mumbai, India |  |
 | 25 Dec | [Internship -Optometry](https://dronacharya.ai/jobs/internship-optometry-narayana-nethralaya-zshtxwv225) | Narayana Nethralaya | Bangalore, Karnataka, India |  |
 | 24 Dec | [Customer Support Intern](https://dronacharya.ai/jobs/customer-support-intern-inkle-qfjpxm2vbh) | Inkle | Bengaluru, India |  |
 | 24 Dec | [Software Intern](https://dronacharya.ai/jobs/software-intern-reorbit-rx3swketey) | ReOrbit | Bengaluru, India |  |
@@ -12,14 +15,13 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 24 Dec | [Scrum Master](https://dronacharya.ai/jobs/scrum-master-version-1-hv1gpkw348) | Version 1 | Bengaluru, KA, India |  |
 | 24 Dec | [HR Intern](https://dronacharya.ai/jobs/hr-intern-bold-magazine-mf3zmfj0pt) | BOLD Magazine | Chennai, India |  |
 | 24 Dec | [Intern - P&C Operations](https://dronacharya.ai/jobs/intern-p-and-c-operations-ikea-8jj8e534qx) | IKEA | Bangalore, Karnataka, India |  |
+| 24 Dec | [External Intern](https://dronacharya.ai/jobs/external-intern-hpe-m0kt95nfrv) | HPE | Bengaluru, Karnātaka, India |  |
 | 24 Dec | [Intern](https://dronacharya.ai/jobs/intern-trident-group-india-nwj4yhnygz) | Trident Group (India) | DHAULA, India |  |
 | 24 Dec | [Intern/Apprentice Quality](https://dronacharya.ai/jobs/intern-apprentice-quality-technipfmc-v0rsr9a24g) | TechnipFMC | Hyderabad, TG, India |  |
 | 24 Dec | [Intern \| Fresher \| Delhi \| M&A-Transaction Diligence, Execution & Reporting](https://dronacharya.ai/jobs/intern-fresher-delhi-m-and-a-transaction-diligence-execution-and-repor-yetzw3jtv7) | Deloitte Portugal | Delhi, India |  |
-| 24 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-5q439scpzy) | Genpact | India |  |
 | 24 Dec | [STEM Programme Facilitator Intern - Girls4Tech](https://dronacharya.ai/jobs/stem-programme-facilitator-intern-girls4tech-thinktac-sx0vgpzgrf) | ThinkTac | Thane, Maharashtra, India | ₹15,000 per month |
+| 24 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-5q439scpzy) | Genpact | India |  |
 | 23 Dec | [Intern- Technical Application Engineering](https://dronacharya.ai/jobs/intern-technical-application-engineering-ge-vernova-yqjvwmv93t) | GE Vernova | Pallavaram, TN, India |  |
-| 23 Dec | [M0010 Intern Professional](https://dronacharya.ai/jobs/m0010-intern-professional-fedex-express-sverige-ab-cfmwqtv9f8) | FedEx Express Sverige AB | Mumbai, MH, India |  |
-| 23 Dec | [Data Science Intern](https://dronacharya.ai/jobs/data-science-intern-payu-india-3gtqf7rt2q) | PayU India | Gurgaon, India |  |
 | 23 Dec | [Intern Performance Marketing - Marketplace](https://dronacharya.ai/jobs/intern-performance-marketing-marketplace-puma-hb4xkptnm5) | Puma | Bengaluru, APAC, India |  |
 | 23 Dec | [Summer 2027 Intern- Technical Support](https://dronacharya.ai/jobs/summer-2027-intern-technical-support-salesforce-fm7c9jyshk) | Salesforce | Bangalore, India |  |
 | 23 Dec | [Product Management Intern](https://dronacharya.ai/jobs/product-management-intern-exactable-1tccjay8te) | Exactable | Pune, Maharashtra, India |  |
@@ -29,11 +31,12 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 22 Dec | [Founder's Office Intern (Talent)](https://dronacharya.ai/jobs/founder-s-office-intern-talent-prodigal-s35wr03dmw) | Prodigal | Mumbai |  |
 | 22 Dec | [University Intern](https://dronacharya.ai/jobs/university-intern-marriott-international-ehte94c9a3) | Marriott International | Jaipur, India |  |
 | 22 Dec | [Digital Marketing Analytics Intern](https://dronacharya.ai/jobs/digital-marketing-analytics-intern-teradata-x2s13x8kmt) | Teradata | New Delhi, Delhi, India |  |
-| 22 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-1rt6zn08m7) | Genpact | Bangalore, India |  |
+| 22 Dec | [Interns](https://dronacharya.ai/jobs/interns-genpact-et2bcq2dmk) | Genpact | Bangalore, India |  |
 | 22 Dec | [Machine Learning, AI Intern](https://dronacharya.ai/jobs/machine-learning-ai-intern-paypal-4pwv7ebqez) | PayPal | Bengaluru, KA,IN, India; Chennai, TN,IN, India |  |
 | 22 Dec | [Cyber Security Engineer - Intern](https://dronacharya.ai/jobs/cyber-security-engineer-intern-paypal-ap47e1r00m) | PayPal | Bengaluru, KA,IN, India |  |
 | 22 Dec | [College Intern](https://dronacharya.ai/jobs/college-intern-hp-05vh3555yx) | HP | Bengaluru, KA, India |  |
 | 22 Dec | [Intern](https://dronacharya.ai/jobs/intern-verse-innovation-48bv5zajg7) | VerSe Innovation | Mantri Commercio, India |  |
+| 22 Dec | [Student Internship - Architecture/ Interiors- Winter 2027 - Bangalore](https://dronacharya.ai/jobs/student-internship-architecture-interiors-winter-2027-bangalore-gensle-sx9sca6te4) | Gensler | Bangalore, India |  |
 | 22 Dec | [Intern \| TP Advisory, Compliance, APA and Controversy management \| Delhi \| Transfer Pricing](https://dronacharya.ai/jobs/intern-tp-advisory-compliance-apa-and-controversy-management-delhi-tra-x93qn9mcvh) | Deloitte Portugal | Delhi, India |  |
 | 21 Dec | [Project Pranita - Intern](https://dronacharya.ai/jobs/project-pranita-intern-marriott-international-y9303qn5dq) | Marriott International | Chandigarh, Chand, India |  |
 | 21 Dec | [Job Title: IT Business Development Executive - Intern](https://dronacharya.ai/jobs/job-title-it-business-development-executive-intern-weq-technologies-adf7en4mjd) | WEQ Technologies | Goregaon, Maharashtra, India |  |
@@ -58,10 +61,10 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 18 Dec | [AI Growth & Digital Marketing Intern (Campus Drive)](https://dronacharya.ai/jobs/ai-growth-and-digital-marketing-intern-campus-drive-cyber-infrastructu-zg5czqjjww) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
 | 18 Dec | [AI-First Trainee Software Engineer (Campus Drive)](https://dronacharya.ai/jobs/ai-first-trainee-software-engineer-campus-drive-cyber-infrastructure-c-pp7fapqdym) | Cyber Infrastructure (CIS) | Indore, Madhya Pradesh, India |  |
 | 18 Dec | [Product Support Intern](https://dronacharya.ai/jobs/product-support-intern-veradigm-0w6qzm3ret) | Veradigm | Pune, India |  |
+| 17 Dec | [Engineering Intern - Structural](https://dronacharya.ai/jobs/engineering-intern-structural-walter-p-moore-8sp5z8k9yy) | Walter P Moore | Bengaluru, KA, India; Pune, India; Ahmedabad, GJ, India |  |
 | 17 Dec | [design intern](https://dronacharya.ai/jobs/design-intern-dr-reddy-s-laboratories-limited-fq88xeekbq) | Dr Reddy's Laboratories Limited | Hyderabad, TS, India |  |
 | 17 Dec | [Intern](https://dronacharya.ai/jobs/intern-payu-india-f2v8q6hfbd) | PayU India | Gurgaon, India |  |
 | 17 Dec | [Product & Packaging Design Intern](https://dronacharya.ai/jobs/product-and-packaging-design-intern-hyv-25hs7wy4d8) | HYV | Delhi NCR, IN, India |  |
-| 17 Dec | [Junior Maconomy Systems Administrator- Internship](https://dronacharya.ai/jobs/junior-maconomy-systems-administrator-internship-icf-msp99txen3) | ICF | Bangalore, India |  |
 | 17 Dec | [CA Internship](https://dronacharya.ai/jobs/ca-internship-procter-and-gamble-n9746fk6cq) | Procter & Gamble | MUMBAI, India |  |
 | 17 Dec | [Investment Intern with Novo Holdings Asia (Based in Mumbai, India)](https://dronacharya.ai/jobs/investment-intern-with-novo-holdings-asia-based-in-mumbai-india-novo-h-p1akbcvm42) | Novo Holdings | Mumbai, Maharashtra, India |  |
 | 17 Dec | [Video Editing & Photography Intern](https://dronacharya.ai/jobs/video-editing-and-photography-intern-hyv-srdf94hhgc) | HYV | Delhi NCR, IN, India |  |
@@ -122,7 +125,6 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 05 Dec | [Courtyard By Marriott Agra - University Intern - AP - Operations](https://dronacharya.ai/jobs/courtyard-by-marriott-agra-university-intern-ap-operations-marriott-in-wsjscbckpx) | Marriott International | Agra, Uttar, India |  |
 | 05 Dec | [Marketing Intern](https://dronacharya.ai/jobs/marketing-intern-payu-india-vj4krkdszn) | PayU India | Bengaluru, India |  |
 | 05 Dec | [Intern - FIX Onboarding Electronic Trading Engineer](https://dronacharya.ai/jobs/intern-fix-onboarding-electronic-trading-engineer-bestex-research-h3bt04zk19) | BestEx Research | Bengaluru, Karnataka, India |  |
-| 05 Dec | [Intern](https://dronacharya.ai/jobs/intern-situsamc-rrdykpdb4x) | SitusAMC | Bengaluru, Karnataka, India |  |
 | 04 Dec | [Cloud Platform Engineer Intern (India)](https://dronacharya.ai/jobs/cloud-platform-engineer-intern-india-sambanova-ppg47jr3pf) | SambaNova | Bengaluru, Karnataka, India |  |
 | 04 Dec | [Technical Support-Internship](https://dronacharya.ai/jobs/technical-support-internship-cuculus-india-4sedgs58v3) | Cuculus India | Remote India; India |  |
 | 04 Dec | [Digital Marketing Intern](https://dronacharya.ai/jobs/digital-marketing-intern-maskoid-technologies-4xs1tg0p4b) | Maskoid Technologies | vadodara, India |  |
@@ -184,11 +186,15 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 25 Nov | [Talent Acquisition Intern- Product hiring](https://dronacharya.ai/jobs/talent-acquisition-intern-product-hiring-paytm-nyr70yrqrk) | Paytm | Noida, Uttar Pradesh |  |
 | 25 Nov | [Growth Marketing Intern](https://dronacharya.ai/jobs/growth-marketing-intern-reo-dev-8z9rcbpcke) | Reo.Dev | Bengaluru |  |
 | 24 Nov | [CA Industrial Internship](https://dronacharya.ai/jobs/ca-industrial-internship-mars-vcntqbqw97) | Mars | Gurgaon, Haryāna, India |  |
+| 23 Nov | [Business Development Intern](https://dronacharya.ai/jobs/business-development-intern-walter-p-moore-58jc0zn1w7) | Walter P Moore | Pune, India |  |
 | 23 Nov | [Aquatic Livelihood & Community Extension Internship](https://dronacharya.ai/jobs/aquatic-livelihood-and-community-extension-internship-jaljeevika-wfj7h4f0nm) | Jaljeevika | Maharashtra, India; Bihar, India; Uttar Pradesh, India; Telangana, India |  |
 | 20 Nov | [Associate- Customer Success - Intern](https://dronacharya.ai/jobs/associate-customer-success-intern-dozee-yc09g2q0j1) | Dozee | Lucknow |  |
 | 20 Nov | [Marketing Intern](https://dronacharya.ai/jobs/marketing-intern-vroutes-spp858mdhz) | VROUTES | Hyderabad, TS, India |  |
+| 19 Nov | [Electrical Intern - MEP](https://dronacharya.ai/jobs/electrical-intern-mep-walter-p-moore-73jxyw00jf) | Walter P Moore | Pune, India |  |
 | 19 Nov | [Intern - Java](https://dronacharya.ai/jobs/intern-java-rmgx-technologies-llp-166xh625bm) | RMgX Technologies LLP | Gurugram, HR, India | ₹18,000 to ₹30,000 per month |
 | 19 Nov | [Springboard Internship - Creative 2D](https://dronacharya.ai/jobs/springboard-internship-creative-2d-landor-5gcayhrnc3) | Landor | Delhi |  |
+| 18 Nov | [Engineering Intern - Diagnostics](https://dronacharya.ai/jobs/engineering-intern-diagnostics-walter-p-moore-376x4vx2w8) | Walter P Moore | Pune, India |  |
+| 18 Nov | [Technical Modeler Intern - Structural](https://dronacharya.ai/jobs/technical-modeler-intern-structural-walter-p-moore-daksvhvjzb) | Walter P Moore | Bengaluru, KA, India; Pune, India; Ahmedabad, GJ, India |  |
 | 18 Nov | [ZOHO DEVELOPER - ENTRY LEVEL](https://dronacharya.ai/jobs/zoho-developer-entry-level-redian-software-8qn8xh63g8) | Redian Software | Noida, India, India |  |
 | 17 Nov | [SDR Intern](https://dronacharya.ai/jobs/sdr-intern-weekday-jrpddhksa5) | Weekday | Bengaluru |  |
 | 17 Nov | [Springboard Internship - Client Services](https://dronacharya.ai/jobs/springboard-internship-client-services-landor-fds94g7ezg) | Landor | Delhi |  |
@@ -220,12 +226,13 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 02 Nov | [Research Engineering Intern, AI Evaluations](https://dronacharya.ai/jobs/research-engineering-intern-ai-evaluations-karya-tkqy8gv1cw) | Karya | Bengaluru, India |  |
 | 02 Nov | [Intern](https://dronacharya.ai/jobs/intern-xoriant-97774trwfr) | Xoriant | Pune, Maharashtra, India |  |
 | 01 Nov | [US IT Recruiter - Freshers](https://dronacharya.ai/jobs/us-it-recruiter-freshers-martinet-technologies-9chwsqrex6) | Martinet Technologies | Karimnagar, Telangana, India |  |
+| 30 Oct | [Mechanical Intern - MEP](https://dronacharya.ai/jobs/mechanical-intern-mep-walter-p-moore-r1qpsz5ss6) | Walter P Moore | Pune, India |  |
 | 28 Oct | [Graphic Design Intern](https://dronacharya.ai/jobs/graphic-design-intern-hire-hangar-2gz2wxzxb7) | Hire Hangar | South Africa; Egypt; Colombia; Peru; India; Philippines; Nicaragua; Ethiopia |  |
-| 28 Oct | [Social Media Intern](https://dronacharya.ai/jobs/social-media-intern-flix-55za86jkc9) | Flix | Gurugram |  |
 | 28 Oct | [Frontend Engineer - Internship](https://dronacharya.ai/jobs/frontend-engineer-internship-certa-z5ggbdv8sz) | Certa | India |  |
 | 28 Oct | [Internship - Customer Service (Bangalore)](https://dronacharya.ai/jobs/internship-customer-service-bangalore-avery-dennison-zqg32baqep) | Avery Dennison | Bangalore, Karnataka, India |  |
 | 27 Oct | [Talent Acquisition Intern](https://dronacharya.ai/jobs/talent-acquisition-intern-inkle-5q5kt5mna7) | Inkle | Bengaluru, India |  |
 | 27 Oct | [People Operations Intern](https://dronacharya.ai/jobs/people-operations-intern-fampay-gxmeta7bm7) | FamPay | Bengaluru |  |
+| 26 Oct | [Engineering Intern - Water Resources](https://dronacharya.ai/jobs/engineering-intern-water-resources-walter-p-moore-e7ffnx0mbn) | Walter P Moore | Ahmedabad, GJ, India |  |
 | 26 Oct | [Product Engineer Intern](https://dronacharya.ai/jobs/product-engineer-intern-prodoc-ai-pfs2vtxqrh) | Prodoc AI | Bengaluru, Karnataka, India |  |
 | 23 Oct | [Marketing Intern](https://dronacharya.ai/jobs/marketing-intern-alois-solutions-69ht1e7gt3) | ALOIS Solutions | Vadodara, India |  |
 | 23 Oct | [Compliance & Operations Intern](https://dronacharya.ai/jobs/compliance-and-operations-intern-inkle-emer7byqdg) | Inkle | Bengaluru, India |  |
@@ -262,12 +269,14 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 26 Sep | [Account Management Intern](https://dronacharya.ai/jobs/account-management-intern-thumpn-b448eja8t1) | thumpN | Mumbai, India |  |
 | 25 Sep | [HR Intern - Indore](https://dronacharya.ai/jobs/hr-intern-indore-grassi-india-g54m9wa5ns) | Grassi India | Indore, Madhya Pradesh |  |
 | 24 Sep | [Research Intern](https://dronacharya.ai/jobs/research-intern-pramaana-labs-v960zj4j95) | Pramaana Labs | Palo Alto; Bengaluru |  |
+| 23 Sep | [Intern - HR](https://dronacharya.ai/jobs/intern-hr-bain-and-company-tyed9hac6f) | Bain & Company | New Delhi |  |
 | 21 Sep | [MTS - Research Scientist Internship](https://dronacharya.ai/jobs/mts-research-scientist-internship-collinear-ai-hhsevwnrk0) | Collinear AI | Sunnyvale, California; San Francisco, CA; Bengaluru, India |  |
 | 21 Sep | [Store Promotor](https://dronacharya.ai/jobs/store-promotor-scanimart-ys7mcwdrm9) | Scanimart | Delhi, India | ₹5,000 to ₹6,000 per month |
 | 18 Sep | [Product Quality Intern](https://dronacharya.ai/jobs/product-quality-intern-aftershoot-zmtj7450vg) | Aftershoot | Delhi |  |
 | 17 Sep | [Hotel Development Intern India](https://dronacharya.ai/jobs/hotel-development-intern-india-kerten-hospitality-3fyvwkjcse) | Kerten Hospitality | New Delhi, India, Remote |  |
 | 17 Sep | [Mechanical Engineer - Internship](https://dronacharya.ai/jobs/mechanical-engineer-internship-airbound-90mxywe9s8) | Airbound | Bangalore |  |
 | 17 Sep | [Founder’s Office Intern](https://dronacharya.ai/jobs/founder-s-office-intern-weekday-vndk5m9c0b) | Weekday | India |  |
+| 16 Sep | [Engineering Intern - Water Resources](https://dronacharya.ai/jobs/engineering-intern-water-resources-walter-p-moore-67ygz0228x) | Walter P Moore | Delhi, India |  |
 | 16 Sep | [Intern - Graphic Designer](https://dronacharya.ai/jobs/intern-graphic-designer-angel-and-genie-bsjt5ekemg) | Angel and Genie | Ahmedabad |  |
 | 15 Sep | [Marketing & Advertising Intern](https://dronacharya.ai/jobs/marketing-and-advertising-intern-scanimart-1h6saaaz27) | Scanimart | Noida, India |  |
 | 15 Sep | [Quality Check Intern - Hardware](https://dronacharya.ai/jobs/quality-check-intern-hardware-instawork-y6cr4mpm4f) | Instawork | Bengaluru, Karnataka, India |  |
@@ -295,14 +304,5 @@ Updated 25 December 2026. 300 newest open roles, newest first. Each link opens t
 | 17 Aug | [Decathlon BHOPAL INTERNSHIP (Omni Sport Advisor) October to December 2026](https://dronacharya.ai/jobs/decathlon-bhopal-internship-omni-sport-advisor-october-to-december-202-shqp419d5z) | Decathlon India | Bhopal, Madhya Pradesh, India |  |
 | 13 Aug | [Talent Acquisition Intern](https://dronacharya.ai/jobs/talent-acquisition-intern-sprinto-4av3rpqj1x) | Sprinto | Bengaluru |  |
 | 13 Aug | [Intern](https://dronacharya.ai/jobs/intern-jakson-group-krtg3vc800) | Jakson Group | New Delhi, Delhi, India |  |
-| 12 Aug | [Founder's Office Intern - Partnerships](https://dronacharya.ai/jobs/founder-s-office-intern-partnerships-human-archive-yq1gkt5wwv) | Human Archive | India |  |
-| 10 Aug | [\[Backend, Onsite\] Software Engineering Intern](https://dronacharya.ai/jobs/backend-onsite-software-engineering-intern-enterpret-5d2g2c7tn3) | Enterpret | Bengaluru, Onsite |  |
-| 07 Aug | [ASDE Interns (Full Stack Development)](https://dronacharya.ai/jobs/asde-interns-full-stack-development-alliance-recruitment-agency-nrqdxtn7x2) | Alliance Recruitment Agency | Delhi, Delhi, India, India | ₹15,000 per month |
-| 06 Aug | [Automation Engineer Intern, (F/M)](https://dronacharya.ai/jobs/automation-engineer-intern-f-m-vinci-energies-young-talents-days-aq976bm7c5) | VINCI Energies Young Talents Days | Bengaluru, India |  |
-| 05 Aug | [DevOps Engineer - AWS](https://dronacharya.ai/jobs/devops-engineer-aws-redpulse-software-ep871f20ft) | Redpulse Software | Karur, Tamil Nadu, India | ₹10,000 to ₹25,000 per month |
-| 31 Jul | [Fulfilment Intern](https://dronacharya.ai/jobs/fulfilment-intern-atlys-akrc06x2s4) | Atlys | Delhi HQ |  |
-| 31 Jul | [🚀 Internship Opportunity 2026](https://dronacharya.ai/jobs/internship-opportunity-2026-ganpat-university-3ent4r2sxy) | Ganpat University | Ganpat University Ganpat Vidyanagar Ahmedabad Mehsana Gujarat GJ India |  |
-| 30 Jul | [Inside Sales Intern](https://dronacharya.ai/jobs/inside-sales-intern-fresh-prints-0hjd5w94bs) | Fresh Prints | India (Remote) |  |
-| 24 Jul | [Marketing Intern](https://dronacharya.ai/jobs/marketing-intern-hudson-manpower-ty90p549z9) | Hudson Manpower | Mumbai | ₹10,000 to ₹15,000 per month |
 
 [Back to all lists](README.md)
