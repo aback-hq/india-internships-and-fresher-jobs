@@ -1,7 +1,8 @@
-"""Rebuilds the job lists in this repository from Dronacharya's public API. No key, no dependencies."""
+"""Rebuilds the job lists in this repository from Aback Jobs' public API. No key, no dependencies."""
 import datetime, html, json, pathlib, re, sys, time, urllib.parse, urllib.request
 
-API = "https://dronacharya.ai/api/v1/jobs"
+SITE = "https://abackjobs.com"
+API = f"{SITE}/api/v1/jobs"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 MAX_ROWS = 300
 LISTS = [
@@ -32,6 +33,8 @@ def jobs(params, keep):
         for job in data["jobs"]:
             # One line per role: employers often post the same one several times with small spelling changes.
             role = (re.sub(r"\W+", "", job["title"]).lower(), job["company"], job["location"])
+            if not str(job.get("url", "")).startswith(f"{SITE}/jobs/"):
+                continue
             if role not in seen and (keep is None or keep(job)):
                 seen.add(role)
                 out.append(job)
@@ -49,8 +52,6 @@ def cell(text):
 def table(rows):
     lines = ["| Posted | Role | Company | Place | Pay |", "|---|---|---|---|---|"]
     for j in rows:
-        if not str(j.get("url", "")).startswith("https://dronacharya.ai/jobs/"):
-            continue
         day = datetime.datetime.fromisoformat(j["posted_at"].replace("Z", "+00:00")).astimezone(IST).strftime("%d %b") if j.get("posted_at") else ""
         lines.append(f"| {day} | [{cell(j['title'])}]({j['url']}) | {cell(j['company'])} | {cell(j['location'])} | {cell(j['pay'])} |")
     return "\n".join(lines)
@@ -59,8 +60,9 @@ def table(rows):
 def main():
     today = datetime.datetime.now(IST).strftime("%d %B %Y").lstrip("0")
     built = [(name, title, jobs(params, keep)) for name, title, params, keep in LISTS]
-    if not built[0][2]:
-        sys.exit("no internships came back: keeping the old lists")
+    empty = [title for _, title, rows in built if not rows]
+    if empty:
+        sys.exit(f"nothing to list for {', '.join(empty)}: keeping the old lists")
     for name, title, rows in built:
         pathlib.Path(name).write_text(f"# {title}\n\nUpdated {today}. {len(rows)} newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.\n\n{table(rows)}\n\n[Back to all lists](README.md)\n", encoding="utf-8")
     rows = built[0][2][:25]
@@ -79,10 +81,10 @@ Open internships, fresher jobs and graduate roles in India, read from employers'
 
 ## How this list works
 
-- A small script ([update.py](update.py)) rebuilds it every morning from the free public API of [Dronacharya](https://dronacharya.ai/jobs/internships), a job search site. This list is made by Dronacharya's maker.
+- A small script ([update.py](update.py)) rebuilds it every morning from the free public API of [Aback Jobs](https://abackjobs.com/jobs/internships), a job search site. This list is made by Aback Jobs' maker.
 - Roles come off the list when the employer closes them. One may close between two updates, so the employer's page has the last word.
 - Pay is shown only when the employer states it.
-- No employer should ask you to pay for a job, an interview or training. If one does, [report it](https://dronacharya.ai/jobs/trust).
+- No employer should ask you to pay for a job, an interview or training. If one does, [report it](https://abackjobs.com/jobs/trust).
 
 Something wrong or missing? Open an issue.
 """, encoding="utf-8")
