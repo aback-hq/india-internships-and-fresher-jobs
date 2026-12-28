@@ -1,6 +1,6 @@
 # Remote fresher jobs and internships
 
-Updated 27 December 2026. 202 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 28 December 2026. 202 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 27 December 2026. 202 newest open roles, newest first. Each link opens t
 | 17 Nov | [SDR Intern](https://abackjobs.com/jobs/sdr-intern-weekday-jrpddhksa5) | Weekday | Bengaluru |  |
 | 09 Nov | [Interview Coordination & No-Show Specialist Intern](https://abackjobs.com/jobs/interview-coordination-and-no-show-specialist-intern-weekday-vpcag8bydb) | Weekday | India |  |
 | 28 Oct | [Graphic Design Intern](https://abackjobs.com/jobs/graphic-design-intern-hire-hangar-2gz2wxzxb7) | Hire Hangar | South Africa; Egypt; Colombia; Peru; India; Philippines; Nicaragua; Ethiopia |  |
-| 08 Oct | [Software Engineering Intern](https://abackjobs.com/jobs/software-engineering-intern-lupyd-snaakxha0y) | Lupyd | Bengaluru, Karnataka, India |  |
+| 08 Oct | [Software Engineering Intern](https://abackjobs.com/jobs/software-engineering-intern-lupyd-snaakxha0y) | Lupyd | India |  |
 | 08 Oct | [Growth & Marketing Intern](https://abackjobs.com/jobs/growth-and-marketing-intern-lupyd-dnxdqd0p0a) | Lupyd | Bengaluru, Karnataka, India |  |
 | 01 Oct | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://abackjobs.com/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-yawbaw645p) | Sapsol Technologies Inc | Pune Cantonment, Pune, India |  |
 | 17 Sep | [Hotel Development Intern India](https://abackjobs.com/jobs/hotel-development-intern-india-kerten-hospitality-3fyvwkjcse) | Kerten Hospitality | New Delhi, India, Remote |  |
