@@ -1,27 +1,35 @@
 # Fresher and graduate jobs in India
 
-Updated 28 December 2026. 300 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 29 December 2026. 300 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 28 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-nqsn702va1) | Tata Starbucks | India |  |
+| 28 Dec | [INC040: Apprentice, People Operations](https://abackjobs.com/jobs/inc040-apprentice-people-operations-fedex-express-sverige-ab-fajg5ech57) | FedEx | Mumbai, MH, India |  |
+| 28 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-1drvyjwp1q) | IHCL | Chennai, TN, India |  |
+| 28 Dec | [Apprentice - NAPS](https://abackjobs.com/jobs/apprentice-naps-ihcl-0swcew0aww) | IHCL | Jamshedpur, JH, India |  |
+| 28 Dec | [Associate Trainee - SAP (SuccessFactors)- PM GM Job](https://abackjobs.com/jobs/associate-trainee-sap-successfactors-pm-gm-job-yash-technologies-98n13hehnp) | YASH Technologies | Hyderabad, India; Hyderabad, TG, India |  |
+| 28 Dec | [Apprentice - NAPS](https://abackjobs.com/jobs/apprentice-naps-ihcl-zh1xvjb83w) | IHCL | Bangalore, KA, India |  |
+| 28 Dec | [Graduate Engineer Trainee](https://abackjobs.com/jobs/graduate-engineer-trainee-ge-healthcare-wqae1cc81p) | GE HealthCare | Bangalore, Karnataka, India |  |
+| 28 Dec | [Repair Development Trainee Engineer](https://abackjobs.com/jobs/repair-development-trainee-engineer-quest-global-3zsf89dehe) | Quest Global | Bangalore, Karnataka, India |  |
+| 28 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-cadila-pharmaceuticals-9yv6vzcgv3) | Cadila Pharmaceuticals | Dholka, India |  |
+| 28 Dec | [Trainee TBM](https://abackjobs.com/jobs/trainee-tbm-abbott-p7f80rvw93) | Abbott | Hyderabad, Telangāna, India |  |
 | 27 Dec | [Data Engineer Apprentice](https://abackjobs.com/jobs/data-engineer-apprentice-crowe-snpb5an12q) | Crowe | Hyderabad, Telangāna, India |  |
 | 27 Dec | [Trainee, Inventory Management](https://abackjobs.com/jobs/trainee-inventory-management-exemplar-luxury-group-y38md5yejh) | Exemplar Luxury Group | Bengaluru, India |  |
 | 26 Dec | [Chemistry Faculty Jobs in Kota 2026 - Freshers Welcome](https://abackjobs.com/jobs/chemistry-faculty-jobs-in-kota-2026-freshers-welcome-teacher-nest-cons-dt9p274dpb) | Teacher Nest Consultancy | Kota, Rajasthan, India |  |
-| 26 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-qv9m718r54) | Tata Starbucks | India |  |
 | 26 Dec | [Walk-in drive in Ahmedabad on 10Jan27, Sunday - Organic Chemist (Trainee/Research Associate), B.Sc Chemist (Fr](https://abackjobs.com/jobs/walk-in-drive-in-ahmedabad-on-10jan27-sunday-organic-chemist-trainee-r-fkdybd0wk3) | o2h Group | Ahmedabad |  |
 | 26 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-swiss-re-zzeq20xkex) | Swiss Re | Bangalore, KA, India |  |
 | 26 Dec | [Graduate Apprentice Trainee](https://abackjobs.com/jobs/graduate-apprentice-trainee-jabil-bbrq5ark47) | Jabil | Ranjangaon Ganpati, Maharashtra, India |  |
-| 26 Dec | [Apprentice - NAPS](https://abackjobs.com/jobs/apprentice-naps-ihcl-bffkmwsvj4) | IHCL | Bekal, KL, India |  |
 | 26 Dec | [Technical Trainee](https://abackjobs.com/jobs/technical-trainee-cadila-pharmaceuticals-2xk0y9eed9) | Cadila Pharmaceuticals | Jammu (Plant), India |  |
+| 25 Dec | [Management Trainee](https://abackjobs.com/jobs/management-trainee-iol-chemicals-and-pharmaceuticals-96w0c7f1bc) | IOL Chemicals and Pharmaceuticals | Ludhiana, PB, India |  |
 | 25 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-d7cm01qmzt) | Tata Starbucks | Bhurai In, India |  |
 | 25 Dec | [INC036: Apprentice, Supply Chain Warehouse Operations](https://abackjobs.com/jobs/inc036-apprentice-supply-chain-warehouse-operations-fedex-express-sver-9jwzsf1zzw) | FedEx | Gurugram, HR, India; Kolkata, WB, India; Thane, MH, India |  |
 | 25 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-86eb4wzw3t) | IHCL | Bhubaneshwar, India |  |
 | 25 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-340j3b1dwd) | IHCL | Gwalior, MP, India |  |
 | 25 Dec | [Apprentice - NAPS](https://abackjobs.com/jobs/apprentice-naps-ihcl-3e7svc9zz9) | IHCL | Mumbai, MH, India |  |
-| 25 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-cadila-pharmaceuticals-0cykbyc4f8) | Cadila Pharmaceuticals | Dholka, India |  |
 | 24 Dec | [Apprentice Software Engineer](https://abackjobs.com/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
+| 24 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-f8vckrxbk1) | Tata Starbucks | GOA, India |  |
 | 24 Dec | [CA Industrial Trainee](https://abackjobs.com/jobs/ca-industrial-trainee-hsbc-xk57vmt65s) | HSBC | Mumbai, MH,IN, India |  |
-| 24 Dec | [INC040: Apprentice, People Operations](https://abackjobs.com/jobs/inc040-apprentice-people-operations-fedex-express-sverige-ab-fajg5ech57) | FedEx | Mumbai, MH, India |  |
 | 24 Dec | [Management Trainee (Freshers) - RCM US Healthcare](https://abackjobs.com/jobs/management-trainee-freshers-rcm-us-healthcare-neolytix-q9b74sxp1q) | Neolytix | Gurugram, Haryana, India |  |
 | 24 Dec | [CA Industrial Trainee](https://abackjobs.com/jobs/ca-industrial-trainee-glean-cvqp72bn64) | Glean | Bangalore, India |  |
 | 24 Dec | [Apprentice - NAPS](https://abackjobs.com/jobs/apprentice-naps-ihcl-aq944ese2j) | IHCL | Nashik, MH, India |  |
@@ -45,7 +53,6 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 22 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-mt33te4mym) | Tata Starbucks | Raipur, India |  |
 | 22 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-agc49myy55) | IHCL | Mumbai, MH, India |  |
 | 22 Dec | [Industrial Trainee - SaT - National - SaT - TCF - Valuation - Mumbai](https://abackjobs.com/jobs/industrial-trainee-sat-national-sat-tcf-valuation-mumbai-ey-fa4s0mqa04) | EY | Mumbai, MH, India |  |
-| 22 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-zahyejhbg8) | IHCL | Chennai, TN, India |  |
 | 22 Dec | [Talent Pool- GET/ Fresher](https://abackjobs.com/jobs/talent-pool-get-fresher-nec-nhbxpa3mff) | NEC | Noida, UP, India; Bangalore, KA, India; Surat, GJ, India; Hubli, KA, India; Thiruvananthapuram, KL, India; And |  |
 | 22 Dec | [Trainee - AI Job](https://abackjobs.com/jobs/trainee-ai-job-yash-technologies-8zx8ejttc1) | YASH Technologies | Bangalore, KA, India |  |
 | 22 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-yq33ed5v5d) | IHCL | GJ, India |  |
@@ -79,11 +86,7 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 21 Dec | [Apprentice - NATS](https://abackjobs.com/jobs/apprentice-nats-ihcl-n8em3rjxfq) | IHCL | Bhubaneshwar, India |  |
 | 21 Dec | [Learning Designer & Early Career Programs](https://abackjobs.com/jobs/learning-designer-and-early-career-programs-cargill-v2xv9mezra) | Cargill | Bangalore, Karnataka, India |  |
 | 21 Dec | [Trainee](https://abackjobs.com/jobs/trainee-cadila-pharmaceuticals-edjq4wy3dm) | Cadila Pharmaceuticals | Ankleshwar, India |  |
-| 21 Dec | [Client Relationship Support (Apprentice - 12 Months)](https://abackjobs.com/jobs/client-relationship-support-apprentice-12-months-hsbc-vd7yfec6aw) | HSBC | Gurugram, HR,IN, India |  |
 | 20 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-6ghtppcq6y) | IHCL | Pune, MH, India |  |
-| 20 Dec | [Trainee TBM](https://abackjobs.com/jobs/trainee-tbm-abbott-p7f80rvw93) | Abbott | Hyderabad, Telangāna, India |  |
-| 19 Dec | [Client Relationship Support (Apprentice - 12 Months)](https://abackjobs.com/jobs/client-relationship-support-apprentice-12-months-hsbc-7df6t28yxd) | HSBC | Mumbai, MH,IN, India |  |
-| 19 Dec | [HR Operations - Retirement Benefits (Apprentice - 12 Months)](https://abackjobs.com/jobs/hr-operations-retirement-benefits-apprentice-12-months-hsbc-69yknmkw1m) | HSBC | Mumbai, MH,IN, India |  |
 | 19 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-6x7xd9hw6y) | Tata Starbucks | Bhubaneshwar, India |  |
 | 19 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-2t0z1b32jt) | IHCL | Jaisalmer, RJ, India |  |
 | 19 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-ihcl-aah1p93nr5) | IHCL | Mangalore, KA, India |  |
@@ -221,9 +224,6 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 02 Dec | [Trainee](https://abackjobs.com/jobs/trainee-alstom-qkvgzr2cfw) | Alstom | Coimbatore, TN, India |  |
 | 02 Dec | [Graduate Apprentice Trainee - Quality](https://abackjobs.com/jobs/graduate-apprentice-trainee-quality-volvo-group-5arhrfadgh) | Volvo Group | Hosakote, India |  |
 | 02 Dec | [Analog/Mixed-Signal Design Apprenticeship](https://abackjobs.com/jobs/analog-mixed-signal-design-apprenticeship-synopsys-qey055y7xk) | Synopsys | Hyderabad, India |  |
-| 02 Dec | [Client Relationship Management Apprentice (12 Months)](https://abackjobs.com/jobs/client-relationship-management-apprentice-12-months-hsbc-0g8m8qbn6f) | HSBC | Bengaluru, KA,IN, India |  |
-| 02 Dec | [Client Relationship Management Apprentice (12 Months)](https://abackjobs.com/jobs/client-relationship-management-apprentice-12-months-hsbc-2cxzfy5qxn) | HSBC | Mumbai, MH,IN, India |  |
-| 02 Dec | [Client Relationship Management Apprentice (12 Months)](https://abackjobs.com/jobs/client-relationship-management-apprentice-12-months-hsbc-kxqtq9w58x) | HSBC | Gurugram, HR,IN, India |  |
 | 02 Dec | [Trainee Process Designer](https://abackjobs.com/jobs/trainee-process-designer-worley-x2gnpmdawc) | Worley | Hyderabad, Telangana, India |  |
 | 01 Dec | [Store Management Trainee](https://abackjobs.com/jobs/store-management-trainee-tata-starbucks-5kfehacxxg) | Tata Starbucks | Bangalore, India |  |
 | 01 Dec | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-9cj79zc717) | Tata Starbucks | Guwahati, India |  |
@@ -256,10 +256,7 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 27 Nov | [Management Trainee (BBA/MBA)](https://abackjobs.com/jobs/management-trainee-bba-mba-digitals-ai-inc-pq7dm6x8r7) | Digitals AI Inc | Hyderabad, Telangana, India |  |
 | 27 Nov | [Trainee Technical Support Representative - Freelancer /Talent Pool](https://abackjobs.com/jobs/trainee-technical-support-representative-freelancer-talent-pool-side-pmda4eg23v) | Side | Bengaluru, Karnataka, India |  |
 | 27 Nov | [Generative AI Engineer - Freshers 2026/27 (Computer Science or AI Only)](https://abackjobs.com/jobs/generative-ai-engineer-freshers-2026-27-computer-science-or-ai-only-di-0xkfwa8dte) | Digitals AI Inc | Hyderabad, Telangana, India |  |
-| 26 Nov | [Management Trainee](https://abackjobs.com/jobs/management-trainee-iol-chemicals-and-pharmaceuticals-96w0c7f1bc) | IOL Chemicals and Pharmaceuticals | Ludhiana, PB, India |  |
 | 26 Nov | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-ay42sdm2hh) | Tata Starbucks | Chitaikona, India |  |
-| 26 Nov | [Apprentice - NAPS](https://abackjobs.com/jobs/apprentice-naps-ihcl-058d307bdv) | IHCL | Jamshedpur, JH, India |  |
-| 25 Nov | [Apprentice](https://abackjobs.com/jobs/apprentice-tata-starbucks-f8vckrxbk1) | Tata Starbucks | GOA, India |  |
 | 25 Nov | [Retail Project Apprentice](https://abackjobs.com/jobs/retail-project-apprentice-the-estee-lauder-companies-fc651qtaxm) | The Estée Lauder Companies | Mumbai, MH,IN, India |  |
 | 25 Nov | [Supply Chain Apprentice](https://abackjobs.com/jobs/supply-chain-apprentice-the-estee-lauder-companies-e5yx93eyee) | The Estée Lauder Companies | Mumbai, MH,IN, India |  |
 | 23 Nov | [Software Engineer Apprenticeship](https://abackjobs.com/jobs/software-engineer-apprenticeship-microsoft-z6accp26c3) | Microsoft | India |  |
@@ -267,7 +264,6 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 23 Nov | [Procurement Apprentice](https://abackjobs.com/jobs/procurement-apprentice-the-estee-lauder-companies-xevafe1h3a) | The Estée Lauder Companies | Mumbai, MH,IN, India |  |
 | 23 Nov | [Finance Apprentice](https://abackjobs.com/jobs/finance-apprentice-the-estee-lauder-companies-sjr5c2jg9f) | The Estée Lauder Companies | Mumbai, MH,IN, India |  |
 | 23 Nov | [Asst Manager Sales and Distribution - Apprentice (12 Months)](https://abackjobs.com/jobs/asst-manager-sales-and-distribution-apprentice-12-months-hsbc-ff5r9d9j2s) | HSBC | Vadodara, GJ,IN, India |  |
-| 22 Nov | [Credit Support Apprentice (Apprentice-12 Months)](https://abackjobs.com/jobs/credit-support-apprentice-apprentice-12-months-hsbc-gry6bm80k9) | HSBC | Ahmedabad, GJ,IN, India |  |
 | 19 Nov | [Travel Sales Executive - Tele Calling & Chat Support \| Freshers \| Ahmedabad](https://abackjobs.com/jobs/travel-sales-executive-tele-calling-and-chat-support-freshers-ahmedaba-gz9v94a1h6) | Swaraaj Consultancy | Ahmedabad, Gujarat, India | ₹2.2 to 3.6 LPA |
 | 18 Nov | [Business Development Associate (Freshers)](https://abackjobs.com/jobs/business-development-associate-freshers-playto-labs-t4vtgde4ep) | Playto Labs | bangalore, Karnataka, India |  |
 | 18 Nov | [Business Development Associate (Fresher)](https://abackjobs.com/jobs/business-development-associate-fresher-playto-labs-sdqv5kbarp) | Playto Labs | Bangalore, Karnataka, India |  |
@@ -290,6 +286,7 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 31 Oct | [GOglobal Trainee R&D CMS, Healthcare](https://abackjobs.com/jobs/goglobal-trainee-r-and-d-cms-healthcare-merck-kgaa-4aekf10wne) | Merck KGaA | Bangalore, Karnataka, India |  |
 | 30 Oct | [Apprentice, Internal Communications](https://abackjobs.com/jobs/apprentice-internal-communications-connor-clark-and-lunn-financial-gro-dcjbza5vb5) | Connor, Clark & Lunn Financial Group Ltd. | Gurugram, Haryana, India |  |
 | 30 Oct | [Apprentice, IT Operations](https://abackjobs.com/jobs/apprentice-it-operations-connor-clark-and-lunn-financial-group-ltd-sn0tf2ytfc) | Connor, Clark & Lunn Financial Group Ltd. | Gurugram, Haryana, India |  |
+| 30 Oct | [Assistant Manager, Global Sustainability (Apprentice - 12 Months)](https://abackjobs.com/jobs/assistant-manager-global-sustainability-apprentice-12-months-hsbc-gyxn9e8mp1) | HSBC | Mumbai, MH,IN, India |  |
 | 29 Oct | [Management Trainee - Target Market Management](https://abackjobs.com/jobs/management-trainee-target-market-management-sika-ag-6rfddn1wcd) | Sika AG | Delhi, DL, India |  |
 | 26 Oct | [Apprentice - Food & Beverage @​ibis Mumbai Vikhroli](https://abackjobs.com/jobs/apprentice-food-and-beverage-ibis-mumbai-vikhroli-accorhotel-f2bn8mhc1g) | AccorHotel | Mumbai, MH, India |  |
 | 22 Oct | [HR Apprentice](https://abackjobs.com/jobs/hr-apprentice-eaton-bkv1n2jb59) | Eaton | Pune, MH,IN, India |  |
@@ -304,5 +301,8 @@ Updated 28 December 2026. 300 newest open roles, newest first. Each link opens t
 | 01 Oct | [Trainee Solutions Engineer](https://abackjobs.com/jobs/trainee-solutions-engineer-transperfect-ae0z76n7c3) | TransPerfect | Chennai |  |
 | 01 Oct | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://abackjobs.com/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-yawbaw645p) | Sapsol Technologies Inc | Pune Cantonment, Pune, India |  |
 | 30 Sep | [Diploma Engineer Trainee](https://abackjobs.com/jobs/diploma-engineer-trainee-konecranes-6cp4z00qx4) | Konecranes | Kolkata, India |  |
+| 30 Sep | [2027 Campus Hire\_ System Engineer](https://abackjobs.com/jobs/2027-campus-hire-system-engineer-qualcomm-jbt2vx5n33) | Qualcomm | Bengaluru, KA,IN, India |  |
+| 30 Sep | [2027 Campus Hire\_ Engineer\_ HW](https://abackjobs.com/jobs/2027-campus-hire-engineer-hw-qualcomm-s3sahygamh) | Qualcomm | Bengaluru, KA,IN, India; Hyderabad, TS,IN, India |  |
+| 29 Sep | [Apprentice F&B Service](https://abackjobs.com/jobs/apprentice-f-and-b-service-accorhotel-cf1jazmajr) | AccorHotel | Lucknow, UP, India |  |
 
 [Back to all lists](README.md)

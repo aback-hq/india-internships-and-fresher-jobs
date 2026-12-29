@@ -1,12 +1,12 @@
 # Remote fresher jobs and internships
 
-Updated 28 December 2026. 202 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 29 December 2026. 202 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 28 Dec | [Interns](https://abackjobs.com/jobs/interns-genpact-zw9zdtm6ze) | Genpact | India |  |
 | 26 Dec | [Talent Operations Associate (Intern)](https://abackjobs.com/jobs/talent-operations-associate-intern-weekday-zmws2a3swq) | Weekday | India |  |
 | 24 Dec | [Apprentice Software Engineer](https://abackjobs.com/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
-| 24 Dec | [Interns](https://abackjobs.com/jobs/interns-genpact-5q439scpzy) | Genpact | India |  |
 | 23 Dec | [Summer 2027 Intern- Technical Support](https://abackjobs.com/jobs/summer-2027-intern-technical-support-salesforce-fm7c9jyshk) | Salesforce | Bangalore, India |  |
 | 21 Dec | [Contractor-Product Support Intern](https://abackjobs.com/jobs/contractor-product-support-intern-veradigm-gkhqm2a703) | Veradigm | Pune, India |  |
 | 18 Dec | [Trainee Security Analyst](https://abackjobs.com/jobs/trainee-security-analyst-proarch-c7x66k4s1t) | ProArch | Hyderabad, Telangana, India |  |
@@ -28,7 +28,7 @@ Updated 28 December 2026. 202 newest open roles, newest first. Each link opens t
 | 09 Nov | [Interview Coordination & No-Show Specialist Intern](https://abackjobs.com/jobs/interview-coordination-and-no-show-specialist-intern-weekday-vpcag8bydb) | Weekday | India |  |
 | 28 Oct | [Graphic Design Intern](https://abackjobs.com/jobs/graphic-design-intern-hire-hangar-2gz2wxzxb7) | Hire Hangar | South Africa; Egypt; Colombia; Peru; India; Philippines; Nicaragua; Ethiopia |  |
 | 08 Oct | [Software Engineering Intern](https://abackjobs.com/jobs/software-engineering-intern-lupyd-snaakxha0y) | Lupyd | India |  |
-| 08 Oct | [Growth & Marketing Intern](https://abackjobs.com/jobs/growth-and-marketing-intern-lupyd-dnxdqd0p0a) | Lupyd | Bengaluru, Karnataka, India |  |
+| 08 Oct | [Content & Marketing Intern (Unpaid)](https://abackjobs.com/jobs/growth-and-marketing-intern-lupyd-dnxdqd0p0a) | Lupyd | India |  |
 | 01 Oct | [SAP Freshers Training & Simulated Project Experience-Remote - Sapsol Technologie](https://abackjobs.com/jobs/sap-freshers-training-and-simulated-project-experience-remote-sapsol-t-yawbaw645p) | Sapsol Technologies Inc | Pune Cantonment, Pune, India |  |
 | 17 Sep | [Hotel Development Intern India](https://abackjobs.com/jobs/hotel-development-intern-india-kerten-hospitality-3fyvwkjcse) | Kerten Hospitality | New Delhi, India, Remote |  |
 | 17 Sep | [Founder’s Office Intern](https://abackjobs.com/jobs/founder-s-office-intern-weekday-vndk5m9c0b) | Weekday | India |  |
