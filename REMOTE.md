@@ -1,9 +1,10 @@
 # Remote fresher jobs and internships
 
-Updated 29 December 2026. 202 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 30 December 2026. 203 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
+| 29 Dec | [Finance Intern(T&E)](https://abackjobs.com/jobs/finance-intern-t-and-e-better-mortgage-7ktak0939x) | Better Mortgage | Gurugram, Haryana |  |
 | 28 Dec | [Interns](https://abackjobs.com/jobs/interns-genpact-zw9zdtm6ze) | Genpact | India |  |
 | 26 Dec | [Talent Operations Associate (Intern)](https://abackjobs.com/jobs/talent-operations-associate-intern-weekday-zmws2a3swq) | Weekday | India |  |
 | 24 Dec | [Apprentice Software Engineer](https://abackjobs.com/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
