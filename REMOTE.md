@@ -1,6 +1,6 @@
 # Remote fresher jobs and internships
 
-Updated 30 December 2026. 203 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 31 December 2026. 129 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
@@ -8,7 +8,6 @@ Updated 30 December 2026. 203 newest open roles, newest first. Each link opens t
 | 28 Dec | [Interns](https://abackjobs.com/jobs/interns-genpact-zw9zdtm6ze) | Genpact | India |  |
 | 26 Dec | [Talent Operations Associate (Intern)](https://abackjobs.com/jobs/talent-operations-associate-intern-weekday-zmws2a3swq) | Weekday | India |  |
 | 24 Dec | [Apprentice Software Engineer](https://abackjobs.com/jobs/apprentice-software-engineer-trigyn-y7wk960n3b) | Trigyn | Remote, Delhi, India |  |
-| 23 Dec | [Summer 2027 Intern- Technical Support](https://abackjobs.com/jobs/summer-2027-intern-technical-support-salesforce-fm7c9jyshk) | Salesforce | Bangalore, India |  |
 | 21 Dec | [Contractor-Product Support Intern](https://abackjobs.com/jobs/contractor-product-support-intern-veradigm-gkhqm2a703) | Veradigm | Pune, India |  |
 | 18 Dec | [Trainee Security Analyst](https://abackjobs.com/jobs/trainee-security-analyst-proarch-c7x66k4s1t) | ProArch | Hyderabad, Telangana, India |  |
 | 18 Dec | [Product Support Intern](https://abackjobs.com/jobs/product-support-intern-veradigm-0w6qzm3ret) | Veradigm | Pune, India |  |
@@ -134,78 +133,5 @@ Updated 30 December 2026. 203 newest open roles, newest first. Each link opens t
 |  | [Blockchain (Web3) Intern](https://abackjobs.com/jobs/blockchain-web3-intern-cloud-counselage-pvt-ltd-x4q7xvwh6q) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
 |  | [Strategic Management Intern](https://abackjobs.com/jobs/strategic-management-intern-cloud-counselage-pvt-ltd-xqts0jfcf9) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
 |  | [Operation Intern \| India \| Remote](https://abackjobs.com/jobs/operation-intern-india-remote-summitnext-technologies-sdn-bhd-xqztd6cttx) | SummitNext Technologies Sdn Bhd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Web Development Intern/Co-op](https://abackjobs.com/jobs/web-development-intern-co-op-power-recruitment-y7vhpb8x4r) | Power Recruitment | Dehradun, UK, India, Remote |  |
-|  | [Web Development Intern/Co-op](https://abackjobs.com/jobs/web-development-intern-co-op-power-recruitment-z66hmp4c7z) | Power Recruitment | Jaipur, RJ, India, Remote |  |
-|  | [Unity 3D/Unreal Game Development Intern](https://abackjobs.com/jobs/unity-3d-unreal-game-development-intern-cloud-counselage-pvt-ltd-zbkw2mgg43) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Finance Intern](https://abackjobs.com/jobs/finance-intern-cloud-counselage-pvt-ltd-v78a3yky8k) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-5x11tgmsy9) | Power Recruitment | Dehradun, UK, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-6h9egxa3sz) | Power Recruitment | Mumbai, MH, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-8zrz4apt0a) | Power Recruitment | Ahmedabad, GJ, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-9ys7knbrdw) | Power Recruitment | Noida, UP, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-g5rs69k8e8) | Power Recruitment | Lucknow, UP, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-hb9bz0gpv2) | Power Recruitment | New Delhi, DL, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-kfzz7m1mra) | Power Recruitment | Bengaluru, KA, India, Remote |  |
-|  | [Human Resources (HR) Intern](https://abackjobs.com/jobs/human-resources-hr-intern-cloud-counselage-pvt-ltd-mp7fqd3ncz) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-p741hm7hkx) | Power Recruitment | Faridabad, HR, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-rk7w1cm65t) | Power Recruitment | Kolkata, WB, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-vyjgxyzbd8) | Power Recruitment | Jaipur, RJ, India, Remote |  |
-|  | [Human Resources Intern/Co-op](https://abackjobs.com/jobs/human-resources-intern-co-op-power-recruitment-xz5f08nwje) | Power Recruitment | Gurgaon, UP, India, Remote |  |
-|  | [Legal intern](https://abackjobs.com/jobs/legal-intern-nexgen-hiring-experts-y254gvzg9d) | NexGen Hiring Experts | Chittoor, Andhra Pradesh, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-1fwzcjqg9n) | Power Recruitment | Faridabad, HR, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-2n7q681n7j) | Power Recruitment | Jaipur, RJ, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-32mtqy02mb) | Power Recruitment | Gurugram, HR, India, Remote |  |
-|  | [Email Marketing Intern](https://abackjobs.com/jobs/email-marketing-intern-power-recruitment-3dpghda8b3) | Power Recruitment | New Delhi, DL, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-4vb6dd2vsy) | Power Recruitment | Dehradun, UK, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-4xzdz3pjs9) | Power Recruitment | Lucknow, UP, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-54r3tgaym5) | Power Recruitment | Jaipur, RJ, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-5kw7k0esq6) | Power Recruitment | Kolkata, WB, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-714cbg4sdp) | Power Recruitment | Ahmedabad, GJ, India, Remote |  |
-|  | [Social Media Intern](https://abackjobs.com/jobs/social-media-intern-power-recruitment-73442xeycq) | Power Recruitment | New Delhi, DL, India, Remote |  |
-|  | [Marketing Intern](https://abackjobs.com/jobs/marketing-intern-summitnext-technologies-sdn-bhd-7c62w6j9ne) | SummitNext Technologies Sdn Bhd | Bangalore, Karnataka, India, Remote |  |
-|  | [Marketing & Sales (Sponsorships) Intern](https://abackjobs.com/jobs/marketing-and-sales-sponsorships-intern-cloud-counselage-pvt-ltd-7jn8k9jdde) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-84p2ybt3ax) | Power Recruitment | Noida, UP, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-87qdf17086) | Power Recruitment | Faridabad, HR, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-99qae2bepp) | Power Recruitment | Mumbai, MH, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-b3rg19e7nj) | Power Recruitment | Ahmedabad, GJ, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-cwgeawgxm0) | Power Recruitment | Kolkata, WB, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-d9k60awfd1) | Power Recruitment | Mumbai, MH, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-f89kx9f8ez) | Power Recruitment | Bengaluru, KA, India, Remote |  |
-|  | [Digital Marketing Intern](https://abackjobs.com/jobs/digital-marketing-intern-cloud-counselage-pvt-ltd-fp3yt8jkc1) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-ftzhxxm86e) | Power Recruitment | Dehradun, UK, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-ghcfwpb9hf) | Power Recruitment | Faridabad, HR, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-j1vmgfsb31) | Power Recruitment | Noida, UP, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-msgte48rnn) | Power Recruitment | Lucknow, UP, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-n2hn9g34xb) | Power Recruitment | Mumbai, MH, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-nrn6b5228c) | Power Recruitment | Bengaluru, KA, India, Remote |  |
-|  | [Growth Strategy Intern](https://abackjobs.com/jobs/growth-strategy-intern-cloud-counselage-pvt-ltd-phw92hq7zm) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Email Marketing Intern/Co-op](https://abackjobs.com/jobs/email-marketing-intern-co-op-power-recruitment-q6ewwcsv24) | Power Recruitment | Gurugram, HR, India, Remote |  |
-|  | [Marketing Intern](https://abackjobs.com/jobs/marketing-intern-cloud-counselage-pvt-ltd-qz0ag0q7he) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-s8rr4e7vg3) | Power Recruitment | Ahmedabad, GJ, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-tvfm8qn8wp) | Power Recruitment | New Delhi, DL, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-vqqnccdb8q) | Power Recruitment | Noida, UP, India, Remote |  |
-|  | [Marketing Intern](https://abackjobs.com/jobs/marketing-intern-summitnext-technologies-sdn-bhd-vr7fepw0mr) | SummitNext Technologies Sdn Bhd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Marketing Copy Writer - Internship](https://abackjobs.com/jobs/marketing-copy-writer-internship-sperax-watqh8607x) | Sperax | Bengaluru, KA, India, Remote |  |
-|  | [Social Media Intern/Co-op](https://abackjobs.com/jobs/social-media-intern-co-op-power-recruitment-wbhxfj05vd) | Power Recruitment | Lucknow, UP, India, Remote |  |
-|  | [Marketing & Sales Intern](https://abackjobs.com/jobs/marketing-and-sales-intern-cloud-counselage-pvt-ltd-wv2ap1se86) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Sales and Marketing Intern/Co-op](https://abackjobs.com/jobs/sales-and-marketing-intern-co-op-power-recruitment-y6m64vbds9) | Power Recruitment | Dehradun, UK, India, Remote |  |
-|  | [Public Relations Management Intern](https://abackjobs.com/jobs/public-relations-management-intern-cloud-counselage-pvt-ltd-mzvefs9z5x) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Quality Assurance Intern](https://abackjobs.com/jobs/quality-assurance-intern-cloud-counselage-pvt-ltd-933p0x9p7x) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [SDET Internship](https://abackjobs.com/jobs/sdet-internship-bridge-it-z7mvec2rt1) | Bridge-it | Bangalore, Karnataka, India, Remote |  |
-|  | [Business Development Intern](https://abackjobs.com/jobs/business-development-intern-cloud-counselage-pvt-ltd-97nwxt3mkz) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [Internship - Sales & Business Development (IN)](https://abackjobs.com/jobs/internship-sales-and-business-development-in-globibo-fjwr942ewk) | Globibo | New Delhi, DL, India, Remote |  |
-|  | [Business Development Intern](https://abackjobs.com/jobs/business-development-intern-power-recruitment-y2eync8tbz) | Power Recruitment | New Delhi, DL, India, Remote |  |
-|  | [Python Developer - Remote Interns](https://abackjobs.com/jobs/python-developer-remote-interns-gigafactor-solutions-2q8gtq577k) | Gigafactor Solutions | Bangalore, Karnataka, India, Remote |  |
-|  | [SDE Intern (Junior Python Developer)](https://abackjobs.com/jobs/sde-intern-junior-python-developer-abex-excellence-pvt-ltd-6rmtgdfnht) | ABEX Excellence Pvt Ltd | Chennai, Tamil Nadu, India, Remote |  |
-|  | [Python Developer Intern (Remotely)](https://abackjobs.com/jobs/python-developer-intern-remotely-gigafactor-solutions-9kbrtpdzm2) | Gigafactor Solutions | Bangalore, Karnataka, India, Remote |  |
-|  | [Python Developer Intern](https://abackjobs.com/jobs/python-developer-intern-gigafactor-solutions-c4zhf8h03k) | Gigafactor Solutions | Bangalore, Karnataka, India, Remote |  |
-|  | [Fullstack Developer Intern](https://abackjobs.com/jobs/fullstack-developer-intern-cloud-counselage-pvt-ltd-ezxpdvb61d) | Cloud Counselage Pvt Ltd | Jaipur, Rajasthan, India, Remote |  |
-|  | [WordPress Developer Intern](https://abackjobs.com/jobs/wordpress-developer-intern-cloud-counselage-pvt-ltd-k8d65k78se) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-|  | [SQL Developer Fresher Interns](https://abackjobs.com/jobs/sql-developer-fresher-interns-gigafactor-solutions-ncxvf4pe8q) | Gigafactor Solutions | Bangalore, Karnataka, India, Remote |  |
-|  | [AI Chatbot Developer Intern](https://abackjobs.com/jobs/ai-chatbot-developer-intern-quantum-strides-llc-vaj4s1dfec) | Quantum Strides LLC | Chennai, Tamil Nadu, India, Remote |  |
-|  | [Android Intern](https://abackjobs.com/jobs/android-intern-cloud-counselage-pvt-ltd-zvmq5sp4g4) | Cloud Counselage Pvt Ltd | Mumbai, Maharashtra, India, Remote |  |
-| 02 Dec | [Sales Intern](https://abackjobs.com/jobs/sales-intern-weekday-9b5fjd2psf) | Weekday | Bengaluru | ₹1.2 to 3 LPA |
-| 19 Aug | [Software Engineer Intern](https://abackjobs.com/jobs/software-engineer-intern-weekday-7qgebvxq4z) | Weekday | Bengaluru | ₹3 to 6 LPA |
-| 31 Aug | [Activations and amp Campaigns Intern](https://abackjobs.com/jobs/activations-and-amp-campaigns-intern-lucidya-kk5rr2j89w) | Lucidya | Riyadh, Riyadh Province, Saudi Arabia; India; Egypt |  |
-| 31 Aug | [Customer Marketing & Product Marketing Knowledge Intern](https://abackjobs.com/jobs/customer-marketing-and-amp-product-marketing-knowledge-intern-lucidya-1g0d16n45k) | Lucidya | Saudi Arabia; India; Egypt |  |
 
 [Back to all lists](README.md)
