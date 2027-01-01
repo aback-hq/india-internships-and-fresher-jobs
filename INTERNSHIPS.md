@@ -1,11 +1,16 @@
 # Internships in India
 
-Updated 31 December 2026. 300 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
+Updated 1 January 2027. 300 newest open roles, newest first. Each link opens the job with its full description; applying happens on the employer's own site.
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
 | 31 Dec | [M0010 Intern Professional](https://abackjobs.com/jobs/m0010-intern-professional-fedex-express-sverige-ab-cfmwqtv9f8) | FedEx | Mumbai, MH, India |  |
+| 31 Dec | [Intern/Trainee - DFT](https://abackjobs.com/jobs/intern-trainee-dft-tessolve-8w7ch45tk9) | Tessolve | Bangalore, Karnataka, India |  |
+| 31 Dec | [Intern](https://abackjobs.com/jobs/intern-franklin-templeton-b9jjr80j25) | Franklin Templeton | Chennai, Tamil Nadu, India |  |
+| 31 Dec | [Intern](https://abackjobs.com/jobs/intern-xoriant-wvdmapb9h5) | Xoriant | Pune, Maharashtra, India |  |
+| 31 Dec | [Intern - Software developer](https://abackjobs.com/jobs/intern-software-developer-philips-d66ct98gx8) | Philips | Chennai, Tamil Nadu, India |  |
 | 31 Dec | [University Intern-AP](https://abackjobs.com/jobs/university-intern-ap-marriott-international-c6x3pxaayf) | Marriott International | Mumbai, Mahar, India |  |
+| 30 Dec | [Binance Accelerator Program - VIP & Institutional Sales Intern](https://abackjobs.com/jobs/binance-accelerator-program-vip-and-institutional-sales-intern-binance-825s4we2sn) | Binance | India |  |
 | 30 Dec | [Intern B&A-70564](https://abackjobs.com/jobs/intern-b-and-a-70564-hitachi-ptqa3q3bgv) | Hitachi | Pune, MH, India |  |
 | 30 Dec | [Intern - Internal Audit](https://abackjobs.com/jobs/intern-internal-audit-oaknorth-b7nstqhd7f) | OakNorth | Gurugram |  |
 | 30 Dec | [Intern- Clinical Project Coordinator](https://abackjobs.com/jobs/intern-clinical-project-coordinator-labcorp-a0dt6jnhd3) | Labcorp | Bengaluru, KA, India |  |
@@ -21,7 +26,6 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 30 Dec | [Internship - MIS](https://abackjobs.com/jobs/internship-mis-tessolve-ne98dvnr5g) | Tessolve | Bangalore, Karnataka, India |  |
 | 30 Dec | [HIH - Co-Op/Intern (Non-US Only)](https://abackjobs.com/jobs/hih-co-op-intern-non-us-only-the-cigna-group-t9a3912420) | The Cigna Group | Hyderabad, Telangāna, India |  |
 | 30 Dec | [Intern- Scientific Product Valorisation](https://abackjobs.com/jobs/intern-scientific-product-valorisation-l-oreal-zny9zh66b5) | L'Oréal | Mumbai, Maharashtra, India |  |
-| 30 Dec | [Intern](https://abackjobs.com/jobs/intern-jabil-14s25v46kd) | Jabil | Ranjangaon Ganpati, Maharashtra, India |  |
 | 29 Dec | [Finance Intern(T&E)](https://abackjobs.com/jobs/finance-intern-t-and-e-better-mortgage-7ktak0939x) | Better Mortgage | Gurugram, Haryana |  |
 | 29 Dec | [University Intern-AP](https://abackjobs.com/jobs/university-intern-ap-marriott-international-hrwbf0bya7) | Marriott International | Jaipur, India |  |
 | 29 Dec | [Planning Intern](https://abackjobs.com/jobs/planning-intern-technipfmc-wv6990xsx0) | TechnipFMC | Hyderabad, TG, India |  |
@@ -37,7 +41,7 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 29 Dec | [International Clinical Externship In Psychiatry](https://abackjobs.com/jobs/international-clinical-externship-in-psychiatry-harmony-united-psychia-pqntb66ey8) | Harmony United Psychiatric Care | Hyderabad, Telangana, India |  |
 | 28 Dec | [Product Analyst - Intern](https://abackjobs.com/jobs/product-analyst-intern-ixigo-me6rxzwh6f) | ixigo | Gurugram, HARYANA, India |  |
 | 28 Dec | [Customer Experience Intern](https://abackjobs.com/jobs/customer-experience-intern-sarvam-ai-gk2esfgjye) | Sarvam AI | Bengaluru |  |
-| 28 Dec | [External Intern](https://abackjobs.com/jobs/external-intern-hpe-9daebpje50) | HPE | Bengaluru, Karnātaka, India |  |
+| 28 Dec | [Intern/Trainee -Silicon Validation Engineer 1](https://abackjobs.com/jobs/intern-trainee-silicon-validation-engineer-1-tessolve-k580svk1z0) | Tessolve | Chennai, Tamil Nadu, India |  |
 | 28 Dec | [Graduate Engineer Trainee](https://abackjobs.com/jobs/graduate-engineer-trainee-ge-healthcare-vqnh7emyzq) | GE HealthCare | Bangalore, Karnataka, India |  |
 | 27 Dec | [AI/ML Campus Intern](https://abackjobs.com/jobs/ai-ml-campus-intern-xoriant-hxj4vhf8dn) | Xoriant | Bengaluru, Karnataka, India |  |
 | 26 Dec | [Intern](https://abackjobs.com/jobs/intern-ge-vernova-1zn80z4ss3) | GE Vernova | Bengaluru, KA, India |  |
@@ -57,7 +61,6 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 24 Dec | [Product Management Intern](https://abackjobs.com/jobs/product-management-intern-rubrik-3r5kr9hb23) | Rubrik | Bangalore |  |
 | 24 Dec | [Intern](https://abackjobs.com/jobs/intern-trident-group-india-nwj4yhnygz) | Trident Group (India) | DHAULA, India |  |
 | 24 Dec | [STEM Programme Facilitator Intern - Girls4Tech](https://abackjobs.com/jobs/stem-programme-facilitator-intern-girls4tech-thinktac-sx0vgpzgrf) | ThinkTac | Thane, Maharashtra, India | ₹15,000 per month |
-| 23 Dec | [Intern- Technical Application Engineering](https://abackjobs.com/jobs/intern-technical-application-engineering-ge-vernova-yqjvwmv93t) | GE Vernova | Pallavaram, TN, India |  |
 | 23 Dec | [Intern \| OGC/Legal \| Delhi \| OGC/Legal](https://abackjobs.com/jobs/intern-ogc-legal-delhi-ogc-legal-deloitte-portugal-f7v0y96700) | Deloitte Portugal | Delhi, India |  |
 | 23 Dec | [Intern Performance Marketing - Marketplace](https://abackjobs.com/jobs/intern-performance-marketing-marketplace-puma-hb4xkptnm5) | Puma | Bengaluru, APAC, India |  |
 | 23 Dec | [SEO & Growth Intern](https://abackjobs.com/jobs/seo-and-growth-intern-exactable-fx9km23gq8) | Exactable | Pune, Maharashtra, India |  |
@@ -65,9 +68,6 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 22 Dec | [Android Development Intern](https://abackjobs.com/jobs/android-development-intern-exactable-1975a7qz3m) | Exactable | Pune, Maharashtra, India |  |
 | 22 Dec | [Founder's Office Intern (Talent)](https://abackjobs.com/jobs/founder-s-office-intern-talent-prodigal-s35wr03dmw) | Prodigal | Mumbai |  |
 | 22 Dec | [Interns](https://abackjobs.com/jobs/interns-genpact-et2bcq2dmk) | Genpact | Bangalore, India |  |
-| 22 Dec | [Machine Learning, AI Intern](https://abackjobs.com/jobs/machine-learning-ai-intern-paypal-4pwv7ebqez) | PayPal | Bengaluru, KA,IN, India; Chennai, TN,IN, India |  |
-| 22 Dec | [Cyber Security Engineer - Intern](https://abackjobs.com/jobs/cyber-security-engineer-intern-paypal-ap47e1r00m) | PayPal | Bengaluru, KA,IN, India |  |
-| 22 Dec | [College Intern](https://abackjobs.com/jobs/college-intern-hp-05vh3555yx) | HP | Bengaluru, KA, India |  |
 | 22 Dec | [Intern](https://abackjobs.com/jobs/intern-verse-innovation-48bv5zajg7) | VerSe Innovation | Mantri Commercio, India |  |
 | 22 Dec | [Student Internship - Architecture/ Interiors- Winter 2027 - Bangalore](https://abackjobs.com/jobs/student-internship-architecture-interiors-winter-2027-bangalore-gensle-sx9sca6te4) | Gensler | Bangalore, India |  |
 | 21 Dec | [Job Title: IT Business Development Executive - Intern](https://abackjobs.com/jobs/job-title-it-business-development-executive-intern-weq-technologies-adf7en4mjd) | WEQ Technologies | Goregaon, Maharashtra, India |  |
@@ -122,16 +122,13 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 15 Dec | [Social Media Intern](https://abackjobs.com/jobs/social-media-intern-vroutes-v8fxzrq4sw) | VROUTES | Bheemunipatnam, AP, India |  |
 | 15 Dec | [Intern](https://abackjobs.com/jobs/intern-valvoline-global-operations-mv8hvcanar) | Valvoline Global Operations | Maharashtra, India |  |
 | 15 Dec | [Intern - Agentic AI](https://abackjobs.com/jobs/intern-agentic-ai-interview-kickstart-bxnrnts907) | Interview Kickstart | Remote - India |  |
-| 15 Dec | [AI Intern - 6 Months Onsite Internship](https://abackjobs.com/jobs/ai-intern-6-months-onsite-internship-seekho-8evs1d5kkk) | Seekho | Bengaluru, Karnataka, India |  |
 | 15 Dec | [Intern-Flexibles](https://abackjobs.com/jobs/intern-flexibles-technipfmc-9ynsxa03w0) | TechnipFMC | Hyderabad, TG, India |  |
 | 15 Dec | [Intern Accessories Design](https://abackjobs.com/jobs/intern-accessories-design-puma-q7n70ed1c8) | Puma | Bengaluru, APAC, India |  |
-| 15 Dec | [Data Science Intern](https://abackjobs.com/jobs/data-science-intern-paypal-r4jb7n97c0) | PayPal | Chennai, TN,IN, India |  |
 | 15 Dec | [Intern - Business Development](https://abackjobs.com/jobs/intern-business-development-reinsurance-group-of-america-sh7ea8hc4x) | Reinsurance Group of America | Mumbai, India |  |
 | 14 Dec | [HR Intern](https://abackjobs.com/jobs/hr-intern-valeo-ktxfpqgnn5) | Valeo | Madras, Tamil Nadu |  |
 | 14 Dec | [Applied Sciences INTERN](https://abackjobs.com/jobs/applied-sciences-intern-microsoft-ga5ab1gt98) | Microsoft | India |  |
 | 14 Dec | [Intern-Engineering (VA)](https://abackjobs.com/jobs/intern-engineering-va-ai-accountant-2vtczpmfbx) | AI Accountant | Bengaluru, Karnataka, India |  |
 | 14 Dec | [Intern Sports Marketing](https://abackjobs.com/jobs/intern-sports-marketing-puma-5cfj6czjyb) | Puma | Bengaluru, APAC, India |  |
-| 14 Dec | [Intern - Strategy & Insights](https://abackjobs.com/jobs/intern-strategy-and-insights-puma-s6exvw0nh1) | Puma | Bengaluru, APAC, India |  |
 | 13 Dec | [Intern](https://abackjobs.com/jobs/intern-hpe-nbf1sp1k2p) | HPE | Bengaluru, Karnātaka, India |  |
 | 11 Dec | [Intern](https://abackjobs.com/jobs/intern-verse-innovation-dk4rc6hft7) | VerSe Innovation | Gurgaon\_Supremework, India |  |
 | 11 Dec | [HR Recruitment & Placement Intern](https://abackjobs.com/jobs/hr-recruitment-and-placement-intern-talentmax-hr-consultants-msadtjpefq) | TalentMax HR Consultants | Indore, India |  |
@@ -149,9 +146,8 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 08 Dec | [Tax \| Intern \| Income Tax Laws \| Hyderabad \| Business Tax](https://abackjobs.com/jobs/tax-intern-income-tax-laws-hyderabad-business-tax-deloitte-portugal-9q23zrmrq1) | Deloitte Portugal | Hyderabad, India |  |
 | 08 Dec | [1009-Intern - Growth Strategy](https://abackjobs.com/jobs/1009-intern-growth-strategy-innovaccer-analytics-mms3xtabk4) | Innovaccer Analytics | Noida, Uttar Pradesh, India |  |
 | 08 Dec | [Full-Stack Content & Video Marketing Intern](https://abackjobs.com/jobs/full-stack-content-and-video-marketing-intern-adesso-byqz5pyf82) | adesso | Cochin, India |  |
-| 07 Dec | [CAO Innovation and Automation Intern](https://abackjobs.com/jobs/cao-innovation-and-automation-intern-teradata-za4wj6amyh) | Teradata | Hyderabad, Telangana, India |  |
-| 07 Dec | [Student Intern](https://abackjobs.com/jobs/student-intern-slb-ae80dpz1pk) | SLB | Pune, MH,IN, India |  |
 | 07 Dec | [2027 Intern - Research PhD Intern](https://abackjobs.com/jobs/2027-intern-research-phd-intern-adobe-kba1nn83my) | Adobe | Bangalore, Karnātaka, India |  |
+| 07 Dec | [Intern \| Not Applicable \| Mumbai \| Human Resources](https://abackjobs.com/jobs/intern-not-applicable-mumbai-human-resources-deloitte-portugal-0gv9jgqpxs) | Deloitte Portugal | Mumbai, India |  |
 | 07 Dec | [Intern \| Talent Acquisition \| Delhi \| Talent](https://abackjobs.com/jobs/intern-talent-acquisition-delhi-talent-deloitte-portugal-374qk00bwt) | Deloitte Portugal | Delhi, India |  |
 | 05 Dec | [Marketing Intern](https://abackjobs.com/jobs/marketing-intern-payu-india-vj4krkdszn) | PayU India | Bengaluru, India |  |
 | 05 Dec | [Intern - FIX Onboarding Electronic Trading Engineer](https://abackjobs.com/jobs/intern-fix-onboarding-electronic-trading-engineer-bestex-research-h3bt04zk19) | BestEx Research | Bengaluru, Karnataka, India |  |
@@ -250,7 +246,6 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 04 Nov | [People Ops Intern](https://abackjobs.com/jobs/people-ops-intern-prodigal-449836qt6v) | Prodigal | Mumbai |  |
 | 03 Nov | [Omni Sport Advisor (INTERN)](https://abackjobs.com/jobs/omni-sport-advisor-intern-decathlon-india-ns9a1ytc0x) | Decathlon India | Mumbai, Maharashtra, India |  |
 | 02 Nov | [Research Engineering Intern, AI Evaluations](https://abackjobs.com/jobs/research-engineering-intern-ai-evaluations-karya-tkqy8gv1cw) | Karya | Bengaluru, India |  |
-| 02 Nov | [Intern](https://abackjobs.com/jobs/intern-xoriant-97774trwfr) | Xoriant | Pune, Maharashtra, India |  |
 | 01 Nov | [US IT Recruiter - Freshers](https://abackjobs.com/jobs/us-it-recruiter-freshers-martinet-technologies-9chwsqrex6) | Martinet Technologies | Karimnagar, Telangana, India |  |
 | 30 Oct | [Mechanical Intern - MEP](https://abackjobs.com/jobs/mechanical-intern-mep-walter-p-moore-r1qpsz5ss6) | Walter P Moore | Pune, India |  |
 | 28 Oct | [Graphic Design Intern](https://abackjobs.com/jobs/graphic-design-intern-hire-hangar-2gz2wxzxb7) | Hire Hangar | South Africa; Egypt; Colombia; Peru; India; Philippines; Nicaragua; Ethiopia |  |
@@ -292,6 +287,7 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 26 Sep | [Account Management Intern](https://abackjobs.com/jobs/account-management-intern-thumpn-b448eja8t1) | thumpN | Mumbai, India |  |
 | 25 Sep | [HR Intern - Indore](https://abackjobs.com/jobs/hr-intern-indore-grassi-india-g54m9wa5ns) | Grassi India | Indore, Madhya Pradesh |  |
 | 24 Sep | [Research Intern](https://abackjobs.com/jobs/research-intern-pramaana-labs-v960zj4j95) | Pramaana Labs | Palo Alto; Bengaluru |  |
+| 23 Sep | [HR Intern](https://abackjobs.com/jobs/hr-intern-jakson-group-eznrk9mmxc) | Jakson Group | Noida, Uttar Pradesh, India |  |
 | 23 Sep | [Intern - HR](https://abackjobs.com/jobs/intern-hr-bain-and-company-tyed9hac6f) | Bain & Company | New Delhi |  |
 | 21 Sep | [MTS - Research Scientist Internship](https://abackjobs.com/jobs/mts-research-scientist-internship-collinear-ai-hhsevwnrk0) | Collinear AI | Sunnyvale, California; San Francisco, CA; Bengaluru, India |  |
 | 21 Sep | [Store Promotor](https://abackjobs.com/jobs/store-promotor-scanimart-ys7mcwdrm9) | Scanimart | Delhi, India | ₹5,000 to ₹6,000 per month |
@@ -304,5 +300,9 @@ Updated 31 December 2026. 300 newest open roles, newest first. Each link opens t
 | 15 Sep | [Marketing & Advertising Intern](https://abackjobs.com/jobs/marketing-and-advertising-intern-scanimart-1h6saaaz27) | Scanimart | Noida, India |  |
 | 15 Sep | [Quality Check Intern - Hardware](https://abackjobs.com/jobs/quality-check-intern-hardware-instawork-y6cr4mpm4f) | Instawork | Bengaluru, Karnataka, India |  |
 | 10 Sep | [Omni Sport Advisor](https://abackjobs.com/jobs/omni-sport-advisor-decathlon-india-ava1hwth35) | Decathlon India | Delhi, India |  |
+| 09 Sep | [Paid Internship - Client Communication & Management Intern (Fresher)](https://abackjobs.com/jobs/paid-internship-client-communication-and-management-intern-fresher-mas-phn40sectc) | Maskoid Technologies | vadodara, GUJARAT, India | ₹60,000 to ₹96,000 per year |
+| 09 Sep | [Talent Acquisition Intern - Noida](https://abackjobs.com/jobs/talent-acquisition-intern-noida-paytm-n5vx9733q5) | Paytm | Noida, Uttar Pradesh |  |
+| 09 Sep | [Interim Engineering Intern\_2027\_HW](https://abackjobs.com/jobs/interim-engineering-intern-2027-hw-qualcomm-h92cm5ntd4) | Qualcomm | Bengaluru, KA,IN, India; Hyderabad, TS,IN, India |  |
+| 08 Sep | [Talent Acquisition Intern - Bangalore](https://abackjobs.com/jobs/talent-acquisition-intern-bangalore-paytm-4w5jezd8s0) | Paytm | Bangalore, Karnataka |  |
 
 [Back to all lists](README.md)

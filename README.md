@@ -1,17 +1,22 @@
 # Internships and fresher jobs in India, updated every day
 
-Open internships, fresher jobs and graduate roles in India, read from employers' own hiring pages. Updated 31 December 2026.
+Open internships, fresher jobs and graduate roles in India, read from employers' own hiring pages. Updated 1 January 2027.
 
 - [Internships in India](INTERNSHIPS.md): 300 roles
-- [Fresher and graduate jobs in India](FRESHER_JOBS.md): 294 roles
-- [Remote fresher jobs and internships](REMOTE.md): 129 roles
+- [Fresher and graduate jobs in India](FRESHER_JOBS.md): 300 roles
+- [Remote fresher jobs and internships](REMOTE.md): 204 roles
 
 ## Newest internships
 
 | Posted | Role | Company | Place | Pay |
 |---|---|---|---|---|
 | 31 Dec | [M0010 Intern Professional](https://abackjobs.com/jobs/m0010-intern-professional-fedex-express-sverige-ab-cfmwqtv9f8) | FedEx | Mumbai, MH, India |  |
+| 31 Dec | [Intern/Trainee - DFT](https://abackjobs.com/jobs/intern-trainee-dft-tessolve-8w7ch45tk9) | Tessolve | Bangalore, Karnataka, India |  |
+| 31 Dec | [Intern](https://abackjobs.com/jobs/intern-franklin-templeton-b9jjr80j25) | Franklin Templeton | Chennai, Tamil Nadu, India |  |
+| 31 Dec | [Intern](https://abackjobs.com/jobs/intern-xoriant-wvdmapb9h5) | Xoriant | Pune, Maharashtra, India |  |
+| 31 Dec | [Intern - Software developer](https://abackjobs.com/jobs/intern-software-developer-philips-d66ct98gx8) | Philips | Chennai, Tamil Nadu, India |  |
 | 31 Dec | [University Intern-AP](https://abackjobs.com/jobs/university-intern-ap-marriott-international-c6x3pxaayf) | Marriott International | Mumbai, Mahar, India |  |
+| 30 Dec | [Binance Accelerator Program - VIP & Institutional Sales Intern](https://abackjobs.com/jobs/binance-accelerator-program-vip-and-institutional-sales-intern-binance-825s4we2sn) | Binance | India |  |
 | 30 Dec | [Intern B&A-70564](https://abackjobs.com/jobs/intern-b-and-a-70564-hitachi-ptqa3q3bgv) | Hitachi | Pune, MH, India |  |
 | 30 Dec | [Intern - Internal Audit](https://abackjobs.com/jobs/intern-internal-audit-oaknorth-b7nstqhd7f) | OakNorth | Gurugram |  |
 | 30 Dec | [Intern- Clinical Project Coordinator](https://abackjobs.com/jobs/intern-clinical-project-coordinator-labcorp-a0dt6jnhd3) | Labcorp | Bengaluru, KA, India |  |
@@ -27,14 +32,9 @@ Open internships, fresher jobs and graduate roles in India, read from employers'
 | 30 Dec | [Internship - MIS](https://abackjobs.com/jobs/internship-mis-tessolve-ne98dvnr5g) | Tessolve | Bangalore, Karnataka, India |  |
 | 30 Dec | [HIH - Co-Op/Intern (Non-US Only)](https://abackjobs.com/jobs/hih-co-op-intern-non-us-only-the-cigna-group-t9a3912420) | The Cigna Group | Hyderabad, Telangāna, India |  |
 | 30 Dec | [Intern- Scientific Product Valorisation](https://abackjobs.com/jobs/intern-scientific-product-valorisation-l-oreal-zny9zh66b5) | L'Oréal | Mumbai, Maharashtra, India |  |
-| 30 Dec | [Intern](https://abackjobs.com/jobs/intern-jabil-14s25v46kd) | Jabil | Ranjangaon Ganpati, Maharashtra, India |  |
 | 29 Dec | [Finance Intern(T&E)](https://abackjobs.com/jobs/finance-intern-t-and-e-better-mortgage-7ktak0939x) | Better Mortgage | Gurugram, Haryana |  |
 | 29 Dec | [University Intern-AP](https://abackjobs.com/jobs/university-intern-ap-marriott-international-hrwbf0bya7) | Marriott International | Jaipur, India |  |
 | 29 Dec | [Planning Intern](https://abackjobs.com/jobs/planning-intern-technipfmc-wv6990xsx0) | TechnipFMC | Hyderabad, TG, India |  |
-| 29 Dec | [Interns](https://abackjobs.com/jobs/interns-genpact-0pjrwtfwy4) | Genpact | Noida, India |  |
-| 29 Dec | [Founder’s Office Intern](https://abackjobs.com/jobs/founder-s-office-intern-prodoc-ai-r69f8h4ag3) | Prodoc AI | Bengaluru, Karnataka, India |  |
-| 29 Dec | [Intern - HR](https://abackjobs.com/jobs/intern-hr-franklin-templeton-z3cxz7wmp5) | Franklin Templeton | Mumbai, Maharashtra, India |  |
-| 29 Dec | [In Store Demonstrator Internship](https://abackjobs.com/jobs/in-store-demonstrator-internship-channelplay-eh78wzdss8) | Channelplay | Chennai, Tamil Nadu, India | Up to ₹8,500 per month |
 
 [See all internships](INTERNSHIPS.md)
 
